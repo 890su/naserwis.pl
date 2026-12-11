@@ -45,7 +45,7 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "NaSerwis.pl",
-  "@id": "https://naserwis.pl",
+  "@id": "https://naserwis.pl/#localbusiness",
   "url": "https://naserwis.pl",
   "telephone": "+48453327678",
   "email": "iharshastsiuk@gmail.com",
@@ -87,17 +87,73 @@
     }
   ],
   "areaServed": [
-    "Ursynów",
-    "Wilanów",
-    "Natolin",
-    "Piaseczno",
-    "Grodzisk Mazowiecki"
+    {
+      "@type": "City",
+      "name": "Warszawa"
+    },
+    {
+      "@type": "Place",
+      "name": "Ursynów"
+    },
+    {
+      "@type": "Place",
+      "name": "Wilanów"
+    },
+    {
+      "@type": "Place",
+      "name": "Natolin"
+    },
+    {
+      "@type": "Place",
+      "name": "Mokotów"
+    },
+    {
+      "@type": "Place",
+      "name": "Sadyba"
+    },
+    {
+      "@type": "Place",
+      "name": "Śródmieście"
+    },
+    {
+      "@type": "Place",
+      "name": "Ochota"
+    },
+    {
+      "@type": "Place",
+      "name": "Wola"
+    },
+    {
+      "@type": "Place",
+      "name": "Ursus"
+    },
+    {
+      "@type": "Place",
+      "name": "Praga-Północ"
+    },
+    {
+      "@type": "Place",
+      "name": "Wawer"
+    },
+    {
+      "@type": "Place",
+      "name": "Piaseczno"
+    },
+    {
+      "@type": "Place",
+      "name": "Grodzisk Mazowiecki"
+    },
+    {
+      "@type": "Place",
+      "name": "Konstancin-Jeziorna"
+    }
   ],
   "sameAs": [
     "https://www.facebook.com/naserwis",
-    "https://www.linkedin.com/company/naserwis"
+    "https://www.linkedin.com/company/naserwis",
+    "https://maps.google.com/?cid=6523002163834342148"
   ],
-  "description": "Naprawa Wi-Fi, sieci LAN i monitoring w Warszawie. Konfiguracja routerów, montaż kabli i kamer. Dojazd do domu lub firmy. Koszt uzgadniamy przed pracą.",
+  "description": "Wi-Fi, internet albo kamery nie działają? Pomoc w Warszawie, 7 dni w tygodniu. W pilnych przypadkach dojazd nawet w ciągu godziny. Od 250 zł. Zadzwoń!",
   "image": "https://naserwis.pl/assets/brand/20261031/share.png"
 }
 </script>
@@ -124,7 +180,7 @@
     "Camera installation"
   ],
   "provider": {
-    "@id": "https://naserwis.pl",
+    "@id": "https://naserwis.pl/#localbusiness",
     "@type": "LocalBusiness",
     "name": "NaSerwis.pl",
     "image": "https://naserwis.pl/assets/brand/20261031/share.png"
@@ -192,7 +248,7 @@
 <link rel="apple-touch-icon" href="/assets/brand/20261031/apple-touch-icon.png">
 <link rel="manifest" href="/assets/brand/20261031/site.webmanifest">
 <style id="layout-fallback">img,svg{max-width:100%}img{height:auto}input,textarea,select{max-width:100%;box-sizing:border-box}</style>
-<link rel="stylesheet" href="/assets/site-177290c41c7f4efb.css">
+<link rel="stylesheet" href="/assets/site-edc4ba3e6d035efe.css">
 </head>
 <body itemscope itemtype="https://schema.org/WebPage" class="cctv-page" data-redesign="service">
 <a class="site-skip-link" href="#main-content">Przejdź do treści</a>
@@ -347,7 +403,7 @@
         <fieldset class="enquiry-choices enquiry-urgency"><legend>Jak pilna jest sprawa?</legend><label class="enquiry-choice"><input type="radio" name="urgency" value="urgent"><span>Pilne</span></label><label class="enquiry-choice"><input type="radio" name="urgency" value="soon"><span>W najbliższym czasie</span></label><label class="enquiry-choice"><input type="radio" name="urgency" value="flexible"><span>Nie spieszy się</span></label></fieldset>
         <div class="form-group"><label for="final-phone">Kontakt do Ciebie</label><input type="text" id="final-phone" name="phone" required minlength="5" maxlength="120" autocomplete="off" placeholder="Telefon, e-mail lub @Telegram" aria-describedby="final-form-contact-help"><small id="final-form-contact-help" class="enquiry-hint">Telefon, e-mail lub @Telegram</small></div>
         <details class="enquiry-extras"><summary>Dodaj imię i adres <span>(nieobowiązkowe)</span></summary><div class="form-group"><label for="final-name">Imię</label><input type="text" id="final-name" name="name" maxlength="120" autocomplete="name"></div><div class="form-group"><label for="final-address">Adres lub miejscowość</label><input type="text" id="final-address" name="address" maxlength="300" autocomplete="address-line1"></div></details>
-        <button type="submit" class="btn btn-primary form-submit">Wyślij zgłoszenie</button><p class="form-privacy-notice">Dane służą do odpowiedzi na zapytanie. Administrator: Ihar Shestsiuk. <a href="/privacy">Prywatność</a>.</p>
+        <button type="submit" class="btn btn-primary form-submit">Wyślij zgłoszenie</button><p class="form-privacy-notice">Dane służą do odpowiedzi na zapytanie. Administrator: Ihar Shestsiuk. <a href="/privacy/">Prywatność</a>.</p>
       </div>
       <div id="final-form-message" role="alert" aria-live="polite"></div><p class="contact-alternatives"><a href="tel:+48453327678"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>Zadzwoń</a><a href="https://wa.me/48453327678" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>WhatsApp</a><a href="https://t.me/naserwis_bot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</a></p>
       <noscript><p>Aby wysłać formularz, włącz JavaScript lub zadzwoń. <a href="tel:+48453327678">+48 453 327 678</a></p></noscript>
@@ -395,7 +451,7 @@
                     </aside><a href="tel:+48453327678" class="preview-hero-call preview-home-mobile-call"><span class="preview-call-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.3 19.3 0 0 1-6-6A19.7 19.7 0 0 1 1.1 3.8 2 2 0 0 1 3.1 1.6h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></span><span><strong>+48 453 327 678</strong><small>Zadzwoń do technika</small></span></a></div></section>
 
     <section class="service-content home-service-content"><div class="container"><div class="service-row"><div class="service-main">
-<section class="cctv-repair" id="cctv-repair" aria-labelledby="cctv-repair-title"><h2 id="cctv-repair-title">Co nie działa w monitoringu?</h2>
+<section class="cctv-repair" id="cctv-repair" aria-labelledby="cctv-repair-title"><h2 id="cctv-repair-title">Co nie działa w monitoringu?</h2><div class="realizacje-grid"><figure class="realizacja"><a href="/img/realizacje/wymiana-uszkodzonych-dyskow-w-rejestratorach-monitoringu.webp"><img src="/img/realizacje/wymiana-uszkodzonych-dyskow-w-rejestratorach-monitoringu-600.webp" alt="Dwa rejestratory ze zdjętymi pokrywami podczas wymiany uszkodzonych dysków" width="450" height="600" loading="lazy" decoding="async"></a><figcaption>Wymiana uszkodzonych dysków w rejestratorach monitoringu.</figcaption></figure><figure class="realizacja"><a href="/img/realizacje/rejestrator-bcs-switch-poe-edimax.webp"><img src="/img/realizacje/rejestrator-bcs-switch-poe-edimax-600.webp" alt="Rejestrator BCS i switch PoE Edimax w szafce" width="600" height="450" loading="lazy" decoding="async"></a><figcaption>Rejestrator BCS i switch PoE Edimax.</figcaption></figure></div>
 <div class="cctv-symptoms"><article class="cctv-symptom"><h3>Brak obrazu lub zakłócenia z kamery</h3><p>Sprawdzamy zasilanie, przewód, złącza i zgodność kamery z rejestratorem.</p></article>
 <article class="cctv-symptom"><h3>Kamera IP jest offline lub traci połączenie</h3><p>Sprawdzamy kabel, port, PoE oraz ustawienia sieci i zasięg Wi-Fi.</p></article>
 <article class="cctv-symptom"><h3>Rejestrator nie nagrywa lub piszczy</h3><p>Sprawdzamy dysk, harmonogram, datę i ustawienia zapisu.</p></article>
@@ -403,7 +459,7 @@
 <article class="cctv-symptom"><h3>Obraz jest rozmyty, zwłaszcza nocą</h3><p>Sprawdzamy obiektyw, ostrość, oświetlenie i odbicia podczerwieni.</p></article>
 <article class="cctv-symptom"><h3>Za dużo alarmów lub brak powiadomień</h3><p>Sprawdzamy detekcję, czułość, harmonogram i ustawienia powiadomień.</p></article></div>
 <p class="cctv-preserve">Jeśli nagrania są ważne, nie formatuj dysku ani nie przywracaj ustawień fabrycznych przed diagnozą. Powiedz nam o tym przy zgłoszeniu.</p></section>
-<section class="cctv-install" id="cctv-install" aria-labelledby="cctv-install-title"><h2 id="cctv-install-title">Montaż kamer i rozbudowa monitoringu</h2>
+<section class="cctv-install" id="cctv-install" aria-labelledby="cctv-install-title"><h2 id="cctv-install-title">Montaż kamer i rozbudowa monitoringu</h2><div class="realizacje-grid"><figure class="realizacja"><a href="/img/realizacje/kamera-kopulkowa-hikvision-na-suficie.webp"><img src="/img/realizacje/kamera-kopulkowa-hikvision-na-suficie-600.webp" alt="Kamera kopułkowa Hikvision zamontowana na suficie" width="450" height="600" loading="lazy" decoding="async"></a><figcaption>Kamera kopułkowa Hikvision zamontowana na suficie.</figcaption></figure><figure class="realizacja"><a href="/img/realizacje/kamera-hikvision-colorvu-na-elewacji.webp"><img src="/img/realizacje/kamera-hikvision-colorvu-na-elewacji-600.webp" alt="Kamera tubowa Hikvision na elewacji budynku" width="450" height="600" loading="lazy" decoding="async"></a><figcaption>Kamera Hikvision zamontowana na elewacji.</figcaption></figure></div>
 <ol class="cctv-install-steps"><li><h3>Ustalenie zakresu</h3><p>Liczba i miejsca kamer, trasy kabli i potrzebny czas przechowywania nagrań.</p></li>
 <li><h3>Montaż i konfiguracja</h3><p>Podłączenie kamer, zasilania i rejestratora. Przy rozbudowie sprawdzamy zgodność urządzeń.</p></li>
 <li><h3>Test przed zakończeniem</h3><p>Sprawdzenie obrazu, zapisu, odtwarzania i uzgodnionego podglądu w telefonie.</p></li></ol><h3 class="cctv-systems-title">Jakie systemy obsługujemy?</h3><ul class="cctv-system-types"><li><strong>IP i Wi-Fi.</strong> Kamery sieciowe, rejestratory NVR i połączenia PoE lub bezprzewodowe.</li>
@@ -428,12 +484,14 @@
 <section class="faq-section"><div class="container"><h2 class="faq-title">Pytania przed wizytą</h2><div class="faq-container"><div class="faq-item faq-visible"><h3 class="faq-question">Czy serwisujecie monitoring po innym instalatorze?</h3><p class="faq-answer">Tak, po sprawdzeniu sprzętu, stanu instalacji i dostępnych uprawnień. Podaj modele urządzeń. Nie zawsze trzeba wymieniać cały system.</p></div>
 <div class="faq-item faq-visible"><h3 class="faq-question">Czy brak obrazu w telefonie oznacza brak nagrań?</h3><p class="faq-answer">Nie zawsze. Lokalny zapis może działać mimo problemu z dostępem zdalnym. Podczas diagnozy sprawdzamy obie funkcje osobno.</p></div></div></div></section>
 
+<section class="week1-trust" aria-labelledby="why-naserwis-title"><div class="container"><h2 id="why-naserwis-title">Dlaczego NaSerwis.pl</h2><ul class="service-features"><li>Dojeżdżamy do domu, mieszkania i firmy w Warszawie oraz okolicach.</li><li>Koszt ustalamy przed pracą. Bez podwójnej opłaty za tę samą pracę.</li><li>Najpierw sprawdzamy to, co już masz. Nowy sprzęt proponujemy tylko wtedy, gdy jest potrzebny.</li><li>Rozmawiamy po polsku, rosyjsku, ukraińsku i angielsku.</li><li>Pracujemy od poniedziałku do niedzieli. VAT nie jest doliczany.</li><li>Na wykonaną przez nas pracę dajemy 30 dni gwarancji.</li><li>W pilnych przypadkach dojazd nawet w ciągu godziny.</li><li>16 lat doświadczenia w sieciach i IT.</li></ul></div></section><section class="week1-guarantee" aria-labelledby="guarantee-title"><div class="container"><h2 id="guarantee-title">Gwarancja</h2><p>Na wykonaną przez nas pracę dajemy 30 dni gwarancji. Jeśli w tym czasie wróci ta sama usterka, którą naprawialiśmy, przyjedziemy i poprawimy ją bez dodatkowej opłaty za naszą pracę.</p><p>Sprzęt, który kupujesz u producenta lub w sklepie (router, Mesh, kamera), ma własną gwarancję producenta – nasza gwarancja dotyczy wykonanej przez nas pracy.</p><p>Gwarancja nie obejmuje uszkodzeń spowodowanych działaniem osób trzecich ani nieprawidłową eksploatacją.</p></div></section>
+
 <section class="reviews" id="reviews" aria-labelledby="reviews-title">
             <div class="container">
                 <h2 id="reviews-title" class="section-title">Opinie naszych klientów</h2>
                 <p class="reviews-intro">Wybrane opinie z Google.</p>
                 <div class="google-link">
-                    <a href="https://share.google/QE9IUpmGJH5j37Nch" target="_blank" rel="noopener noreferrer" class="google-reviews-link">
+                    <a href="https://maps.google.com/?cid=6523002163834342148" target="_blank" rel="noopener noreferrer" class="google-reviews-link">
                         <span class="google-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01z"/></svg></span>
                         <span>Zobacz opinie w Google</span>
                     </a>
@@ -571,6 +629,7 @@
                             </svg>
                         </button>
                                             </div>
+<p class="review-direct"><button type="button" class="review-direct-link" data-review-direct>Wolisz napisać do nas bezpośrednio?</button></p>
                 </div>
             </div>
         </section><div id="review-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -646,7 +705,7 @@
                                                     <span class="district-tag">Wawer</span>
                                                     <span class="district-tag">Piaseczno</span>
                                                     <span class="district-tag">Grodzisk Maz.</span>
-                                                    <span class="district-tag">Konstancin</span>
+                                                    <span class="district-tag">Konstancin-Jeziorna</span>
                                             </div>
                 </div>
                 <div class="footer-section footer-services"><h3>Usługi</h3><ul class="footer-service-links"><li><a href="/naprawa-wifi/">Naprawa i konfiguracja Wi-Fi</a></li><li><a href="/montaz-sieci/">Montaż sieci LAN</a></li><li><a href="/naprawa-sieci/">Naprawa sieci i gniazd RJ45</a></li><li><a href="/serwis-monitoringu/">Monitoring i kamery</a></li></ul></div>
@@ -681,7 +740,7 @@
       <div class="form-group"><label for="quick-message">Opis problemu</label><textarea id="quick-message" name="message" required minlength="3" maxlength="4000" rows="3"></textarea></div>
       <div class="form-group"><label for="quick-phone">Telefon</label><input type="tel" id="quick-phone" name="phone" required minlength="5" maxlength="60" autocomplete="tel" inputmode="tel"></div>
       <details class="enquiry-extras"><summary>Dodaj imię i adres <span>(nieobowiązkowe)</span></summary><div class="form-group"><label for="quick-name">Imię</label><input type="text" id="quick-name" name="name" maxlength="120" autocomplete="name"></div><div class="form-group"><label for="quick-address">Adres lub miejscowość</label><input type="text" id="quick-address" name="address" maxlength="300" autocomplete="address-line1"></div></details>
-      <button type="submit" class="btn btn-primary form-submit">Poproś o kontakt</button><p class="form-privacy-notice">Dane służą do odpowiedzi na zapytanie. Administrator: Ihar Shestsiuk. <a href="/privacy">Prywatność</a>.</p><div id="quick-form-message" role="alert" aria-live="polite"></div>
+      <button type="submit" class="btn btn-primary form-submit">Poproś o kontakt</button><p class="form-privacy-notice">Dane służą do odpowiedzi na zapytanie. Administrator: Ihar Shestsiuk. <a href="/privacy/">Prywatność</a>.</p><div id="quick-form-message" role="alert" aria-live="polite"></div>
     </form>
         </section>
     </div>
@@ -723,6 +782,6 @@
             </svg>
         </button>
     </div>
-<script defer src="/assets/site-26ab57be32390582.js"></script>
+<script defer src="/assets/site-d64461d2e352f719.js"></script>
 </body>
 </html>

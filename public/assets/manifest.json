@@ -1,5 +1,5 @@
 {
-  "/assets/site-5ec0c8852b99bcb5.css": {
+  "/assets/site-dbb4487aff5ba3ed.css": {
     "type": "css",
     "sources": [
       "/redesign.css?v=20261015"
@@ -8,7 +8,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-7e3be68d5bd4f050.css": {
+  "/assets/site-202543c4e2ed2615.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261009-home1",
@@ -34,7 +34,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-c884f8d35a649704.css": {
+  "/assets/site-be401c49ce3b4b38.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -55,7 +55,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-7553f1cb1381b170.js": {
+  "/assets/site-ecd72fee1b1316ef.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -83,7 +83,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-3877a3cb1d4ca0cd.js": {
+  "/assets/site-be13d6d6ede5db8a.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -100,7 +100,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-e50ee2e9bef3f4e6.css": {
+  "/assets/site-d1fc3e813878772b.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -127,7 +127,7 @@
     "tags": [],
     "locale": "en"
   },
-  "/assets/site-e0a705d1093ea2e5.js": {
+  "/assets/site-cf10e62ad534e975.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -146,7 +146,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-ca974e675a8a6c20.css": {
+  "/assets/site-299c5a3d12422b94.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -165,7 +165,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-51a1cb4d8b97c30e.js": {
+  "/assets/site-28e6a820a269ff96.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -182,7 +182,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-af2c999a50f69a89.js": {
+  "/assets/site-2caf766b4c4255e2.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -199,7 +199,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-6a93ea78dcf0845d.js": {
+  "/assets/site-6603b9705a7b7a33.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -216,7 +216,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-97bf1cdd0b3714f5.css": {
+  "/assets/site-528a8024809cfcc6.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -233,7 +233,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-c4763e8e15d1faee.js": {
+  "/assets/site-5dd46959bf58a8d6.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -248,7 +248,7 @@
       "<script src=\"/guides.js?v=20261010-guide3\" defer></script>"
     ]
   },
-  "/assets/site-177290c41c7f4efb.css": {
+  "/assets/site-edc4ba3e6d035efe.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -269,7 +269,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-0fbf6332b97be889.css": {
+  "/assets/site-d406b6441dd420c0.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -286,7 +286,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-787e7b2281728b41.js": {
+  "/assets/site-ca09b8d84ba536f2.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -311,7 +311,7 @@
     "tags": [],
     "locale": "pl"
   },
-  "/assets/site-9064b266a426073f.js": {
+  "/assets/site-fefb9e45fa9cc99d.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -330,7 +330,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-de98fc6287733d07.js": {
+  "/assets/site-69ddc3f997f4b880.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -347,7 +347,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-26ab57be32390582.js": {
+  "/assets/site-d64461d2e352f719.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -364,7 +364,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-38ab64fc1340fca6.js": {
+  "/assets/site-bd45bbc6baeb94c2.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -381,7 +381,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-1325643d6ce1d863.js": {
+  "/assets/site-721d06d219d5f565.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -398,7 +398,7 @@
       "<script src=\"/weather-network.js?v=20260907-2\" defer></script>"
     ]
   },
-  "/assets/site-5efaa578ddd3e926.js": {
+  "/assets/site-807ad34a6c4e1f42.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -424,7 +424,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-83e545c43f58c61a.js": {
+  "/assets/site-1657a460e1d1d610.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -449,7 +449,7 @@
     "tags": [],
     "locale": "ru"
   },
-  "/assets/site-0de719f86937f685.js": {
+  "/assets/site-d8c088de46034ea7.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -468,7 +468,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-a16029d960e70c9a.js": {
+  "/assets/site-b240c95d0cba1520.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -485,7 +485,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-1c47aa7d44200dd1.js": {
+  "/assets/site-b23d64d12e3c2fb1.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -502,7 +502,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-0218b172804a9bd7.js": {
+  "/assets/site-c181e798855361ef.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -519,7 +519,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-033aa22522829c44.js": {
+  "/assets/site-8222a059bf95d0b5.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -536,7 +536,7 @@
       "<script src=\"/weather-network.js?v=20260907-2\" defer></script>"
     ]
   },
-  "/assets/site-c22f7f5559301add.js": {
+  "/assets/site-a36098cf193001da.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -562,7 +562,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-81384ee32faa24db.js": {
+  "/assets/site-7bc44c8ead3e47bc.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -587,7 +587,7 @@
     "tags": [],
     "locale": "uk"
   },
-  "/assets/site-0959b3a7811a11be.js": {
+  "/assets/site-d08e151c1a40d42a.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -606,7 +606,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-dd3b74ff6f0f1305.js": {
+  "/assets/site-97af37366d7851f5.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -623,7 +623,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-aa87b3ea05d28ec6.js": {
+  "/assets/site-54c41453acf8d053.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -640,7 +640,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-d52b3ec0615d542b.js": {
+  "/assets/site-164a75d19f728967.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -657,7 +657,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-24453adb9e287b4e.js": {
+  "/assets/site-389be1988d05256f.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -674,7 +674,7 @@
       "<script src=\"/weather-network.js?v=20260907-2\" defer></script>"
     ]
   },
-  "/assets/site-9b1a2724fceb63bd.js": {
+  "/assets/site-f2b595c846aea08b.js": {
     "type": "js",
     "sources": [
       "/site-config.js",

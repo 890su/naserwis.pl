@@ -134,7 +134,7 @@ async function processDirectory(directory) {
     html = html.replace(/(<form\b[^>]*>)([\s\S]*?)(<\/form>)/g, (form, start, body, end) => {
       if (!body.includes('name="phone"') || body.includes('class="form-privacy-notice"')) return form;
       const prefix = locale === 'pl' ? '' : '/' + locale;
-      const notice = `<p class="form-privacy-notice">${privacyNotice[locale]} <a href="${prefix}/privacy">${privacyLabel[locale]}</a>.</p>`;
+      const notice = `<p class="form-privacy-notice">${privacyNotice[locale]} <a href="${prefix}/privacy/">${privacyLabel[locale]}</a>.</p>`;
       const alert = body.match(/<[^>]+\brole="alert"[^>]*>/)?.[0];
       return start + (alert ? body.replace(alert, notice + alert) : body + notice) + end;
     });

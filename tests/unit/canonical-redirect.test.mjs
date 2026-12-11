@@ -18,6 +18,19 @@ test('www pages preserve locale, nested path and encoded attribution in one perm
   assert.equal(run('http://www.naserwis.pl/ru/').headers.get('location'), 'https://naserwis.pl/ru/');
 });
 
+test('repeated slashes collapse to the canonical path in one redirect', () => {
+  for (const [from, to] of [
+    ['https://naserwis.pl//naprawa-wifi/', 'https://naserwis.pl/naprawa-wifi/'],
+    ['https://naserwis.pl//', 'https://naserwis.pl/'],
+    ['https://naserwis.pl/naprawa-wifi//', 'https://naserwis.pl/naprawa-wifi/'],
+    ['https://www.naserwis.pl//ru/naprawa-sieci/', 'https://naserwis.pl/ru/naprawa-sieci/']
+  ]) {
+    const response = run(from);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get('location'), to);
+  }
+});
+
 test('canonical host, previews and API requests pass through without a redirect loop', () => {
   const sentinel = new Response('downstream', { status: 202 });
   for (const url of ['https://naserwis.pl/', 'https://naserwis.pl/api/contact', 'https://preview.naserwis-pl.pages.dev/en/', 'http://localhost:8846/']) {

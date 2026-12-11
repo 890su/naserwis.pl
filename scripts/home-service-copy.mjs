@@ -76,18 +76,18 @@ export const copy = {
       ]
     ],
     "home": {
-      "title": "Wi-Fi i sieci Warszawa – naprawa i montaż | NaSerwis.pl",
-      "description": "Naprawa Wi-Fi, sieci LAN i monitoring w Warszawie. Konfiguracja routerów, montaż kabli i kamer. Dojazd do domu lub firmy. Koszt uzgadniamy przed pracą.",
-      "h1": "Wi-Fi i sieci w Warszawie",
-      "accent": "Montaż lub naprawa z dojazdem",
-      "intro": "Naprawiamy Wi-Fi, sieci LAN i monitoring. Konfigurujemy routery, układamy kable i montujemy kamery w Warszawie i okolicy."
+      "title": "Pomoc z Wi-Fi i internetem w Warszawie – dojazd | NaSerwis.pl",
+      "description": "Pomoc z Wi-Fi i internetem w Warszawie, 7 dni w tygodniu. W pilnych przypadkach dojazd nawet w ciągu godziny. 16 lat doświadczenia w sieciach i IT. Zadzwoń!",
+      "h1": "Pomoc z Wi-Fi, internetem i siecią w Warszawie",
+      "accent": "Technik z dojazdem do mieszkania, domu i małej firmy",
+      "intro": "Sprawdzamy, dlaczego Wi-Fi zrywa albo internet nie działa, konfigurujemy routery, układamy kable i montujemy kamery w Warszawie i okolicy."
     },
     "wifi": {
-      "title": "Naprawa Wi-Fi Warszawa – router i Mesh | NaSerwis.pl",
-      "description": "Wi-Fi zrywa lub nie ma internetu? Diagnoza i konfiguracja routera, AP i Mesh w Warszawie. Dojazd do domu lub firmy; zakres i koszt ustalamy przed wizytą.",
-      "h1": "Naprawa Wi-Fi w Warszawie",
-      "accent": "Router, Mesh i zasięg – z dojazdem",
-      "intro": "Wi-Fi zrywa, ma słaby zasięg albo nie ma internetu? Sprawdzamy połączenie i konfigurujemy router, AP lub Mesh.",
+      "title": "Naprawa Wi-Fi i internetu Warszawa – router, Mesh | NaSerwis.pl",
+      "description": "Wi-Fi zrywa albo internet nie działa? Naprawa Wi-Fi, routera i Mesh w Warszawie. W pilnych przypadkach dojazd nawet w ciągu godziny. Gwarancja 30 dni. Zadzwoń!",
+      "h1": "Naprawa Wi-Fi i internetu w Warszawie",
+      "accent": "Router, Mesh i zasięg – dojeżdżamy do domu, mieszkania i małej firmy",
+      "intro": "Wi-Fi zrywa, w drugim pokoju nie ma sygnału albo internet znika po zmianie routera? Przyjeżdżamy, sprawdzamy, gdzie jest przyczyna, i naprawiamy. Zakres i koszt ustalamy, zanim zaczniemy. W pilnych przypadkach dojazd nawet w ciągu godziny.",
       "heading": "Co sprawdzimy i ustawimy",
       "explanation": "Usterkę po stronie operatora trzeba zgłosić operatorowi. Pomożemy ustalić, czy problem dotyczy jego sieci.",
       "routerReplacement": "Po wymianie routera drukarka może przestać drukować, urządzenia smart home mogą stracić połączenie, a podgląd z kamer może przestać działać. Sprawdzamy, czy zmieniła się adresacja sieci i czy urządzenia są dostępne pod dotychczasowymi adresami IP lub nazwami. W razie potrzeby odtwarzamy przypisania adresów i lokalne nazwy urządzeń, a potem sprawdzamy, czy sprzęt działa. Możemy przywrócić poprzednią nazwę i hasło Wi‑Fi, żeby urządzenia połączyły się bez ponownej konfiguracji, albo ustawić nową sieć. Na życzenie konfigurujemy też osobną sieć Wi‑Fi dla gości.",
@@ -117,9 +117,9 @@ export const copy = {
       ]
     },
     "repair": {
-      "title": "Naprawa sieci LAN, gniazd i kabli — Warszawa | NaSerwis.pl",
-      "description": "Naprawa sieci LAN w Warszawie: diagnostyka kabli i portów, gniazda RJ45 i test po naprawie. Dojazd do domu lub firmy; zakres uzgadniamy przed wizytą.",
-      "h1": "Naprawa sieci LAN w Warszawie",
+      "title": "Naprawa sieci komputerowej Warszawa – RJ45, kable | NaSerwis.pl",
+      "description": "Gniazdo RJ45 nie działa, kabel zrywa połączenie? Naprawa sieci komputerowej w Warszawie: diagnoza, naprawa i test. Gwarancja 30 dni. Od 250 zł. Zadzwoń!",
+      "h1": "Naprawa sieci komputerowej i gniazd RJ45 w Warszawie",
       "accent": "Gniazda RJ45, kable i połączenia",
       "intro": "Nie działa gniazdo RJ45, połączenie zanika lub spadła prędkość? Sprawdzamy kabel, złącza i porty.",
       "heading": "Zakres naprawy",
@@ -150,9 +150,9 @@ export const copy = {
       ]
     },
     "install": {
-      "title": "Montaż sieci LAN Warszawa – okablowanie i RJ45 | NaSerwis.pl",
-      "description": "Montaż sieci LAN w Warszawie: plan punktów, okablowanie, gniazda RJ45 i testy po montażu. Dla domów i firm. Wycena projektu lub rozliczenie godzinowe po uzgodnieniu.",
-      "h1": "Montaż sieci LAN w Warszawie",
+      "title": "Instalacja sieci LAN Warszawa – okablowanie, RJ45 | NaSerwis.pl",
+      "description": "Instalacja sieci LAN w domu lub firmie: plan punktów, okablowanie, gniazda RJ45 i test każdej linii. 16 lat doświadczenia w sieciach i IT. Gwarancja 30 dni. Zadzwoń!",
+      "h1": "Instalacja sieci LAN w Warszawie",
       "accent": "Okablowanie i gniazda RJ45 w domu lub firmie",
       "intro": "Prowadzimy kable, montujemy gniazda RJ45 i podłączamy punkty sieciowe do routera lub switcha.",
       "heading": "Co obejmuje montaż LAN",
