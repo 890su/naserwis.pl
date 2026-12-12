@@ -1,5 +1,5 @@
 {
-  "/assets/site-dbb4487aff5ba3ed.css": {
+  "/assets/site-be5afdd447a9791f.css": {
     "type": "css",
     "sources": [
       "/redesign.css?v=20261015"
@@ -8,7 +8,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-202543c4e2ed2615.css": {
+  "/assets/site-0441914264b190b1.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261009-home1",
@@ -34,7 +34,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-be401c49ce3b4b38.css": {
+  "/assets/site-2cd85a73f8c7a70a.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -100,7 +100,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-d1fc3e813878772b.css": {
+  "/assets/site-b067362cc8233565.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -127,7 +127,7 @@
     "tags": [],
     "locale": "en"
   },
-  "/assets/site-cf10e62ad534e975.js": {
+  "/assets/site-366d238144451bb2.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -146,7 +146,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-299c5a3d12422b94.css": {
+  "/assets/site-ab7bd4b573734dfc.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -165,7 +165,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-28e6a820a269ff96.js": {
+  "/assets/site-2c018013e5a7c13b.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -182,7 +182,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-2caf766b4c4255e2.js": {
+  "/assets/site-0ca702506d3e3075.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -199,7 +199,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-6603b9705a7b7a33.js": {
+  "/assets/site-aab86871317b6ede.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -216,7 +216,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-528a8024809cfcc6.css": {
+  "/assets/site-c0122eddb5f183b7.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -248,7 +248,7 @@
       "<script src=\"/guides.js?v=20261010-guide3\" defer></script>"
     ]
   },
-  "/assets/site-edc4ba3e6d035efe.css": {
+  "/assets/site-88b4a9ba63e82e6b.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -269,7 +269,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-d406b6441dd420c0.css": {
+  "/assets/site-79cc838d4fe9539c.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -311,7 +311,7 @@
     "tags": [],
     "locale": "pl"
   },
-  "/assets/site-fefb9e45fa9cc99d.js": {
+  "/assets/site-1adfe06251d76e89.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -330,7 +330,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-69ddc3f997f4b880.js": {
+  "/assets/site-d8713522a2864e41.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -347,7 +347,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-d64461d2e352f719.js": {
+  "/assets/site-a8144e2d466ad11f.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -364,7 +364,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-bd45bbc6baeb94c2.js": {
+  "/assets/site-4f98b18a6f95dbec.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -449,7 +449,7 @@
     "tags": [],
     "locale": "ru"
   },
-  "/assets/site-d8c088de46034ea7.js": {
+  "/assets/site-2ceb5660666e22fd.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -468,7 +468,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-b240c95d0cba1520.js": {
+  "/assets/site-b8d41479ffba44c1.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -485,7 +485,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-b23d64d12e3c2fb1.js": {
+  "/assets/site-e6dac730e179f3ab.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -502,7 +502,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-c181e798855361ef.js": {
+  "/assets/site-d2408ebcd8e50294.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -587,7 +587,7 @@
     "tags": [],
     "locale": "uk"
   },
-  "/assets/site-d08e151c1a40d42a.js": {
+  "/assets/site-9c7df2b97aa1a389.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -606,7 +606,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-97af37366d7851f5.js": {
+  "/assets/site-6957d39daab51bcd.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -623,7 +623,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-54c41453acf8d053.js": {
+  "/assets/site-5e8ef39535ff4cc1.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
@@ -640,7 +640,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-164a75d19f728967.js": {
+  "/assets/site-6612e160620d9d7a.js": {
     "type": "js",
     "sources": [
       "/site-config.js",

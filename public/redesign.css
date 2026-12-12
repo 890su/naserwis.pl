@@ -746,8 +746,9 @@ body[data-redesign] .final-cta>.container>h2{max-width:30ch;margin-inline:auto;t
   body[data-redesign] .reviews-intro{font-size:16px}
   body[data-redesign] .reviews-note{font-size:14px}
 }
-.review-direct{margin:16px 0 0;text-align:center}
-.review-direct-link{background:none;border:0;padding:8px 4px;color:#1d5bd0;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.review-google{margin:4px 0 16px;text-align:center}
+.review-google-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:8px;background:#1d5bd0;color:#fff;font-weight:700;text-decoration:none}
+.review-google-link:hover{color:#fff}
 .realizacje-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:16px 0 8px}
 .realizacja{margin:0}
 .realizacja img{width:100%;height:auto;border-radius:8px;display:block;background:#f3f5f7}
