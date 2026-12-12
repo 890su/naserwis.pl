@@ -700,36 +700,18 @@
             });
         }
 
-        // Click handler
+        // Every rating opens the confirmed Google review form. Google's policy
+        // forbids sending only high scores there and low scores to a private form.
         starButtons.forEach(button => {
             button.addEventListener('click', () => {
-                const rating = parseInt(button.dataset.rating);
+                window.open(googleReviewUrl, '_blank', 'noopener,noreferrer');
+            });
+        });
 
-                if (rating <= 3) {
-                    // Low rating (1-3 stars) - open modal for private feedback
-                    modal.classList.add('active');
-                    document.body.style.overflow = 'hidden';
-
-                    // Pre-fill the rating in the modal
-                    const modalStars = modal.querySelectorAll('.modal-star');
-                    const ratingInput = document.getElementById('modal-rating');
-
-                    if (ratingInput) {
-                        ratingInput.value = rating;
-                    }
-
-                    // Update visual stars
-                    modalStars.forEach((star, index) => {
-                        if (index < rating) {
-                            star.classList.add('filled');
-                        } else {
-                            star.classList.remove('filled');
-                        }
-                    });
-                } else {
-                    // High rating (4-5 stars) - redirect to Google Reviews
-                    window.open(googleReviewUrl, '_blank');
-                }
+        document.querySelectorAll('[data-review-direct]').forEach(button => {
+            button.addEventListener('click', () => {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
             });
         });
     }
@@ -1474,7 +1456,7 @@
     function initPrivacyNotices() {
         const language = document.documentElement.lang || 'pl';
         const prefix = language === 'pl' ? '' : '/' + language;
-        const privacyUrl = prefix + '/privacy';
+        const privacyUrl = prefix + '/privacy/';
         const notices = {
             pl: 'Dane służą do odpowiedzi na zapytanie. Administrator: Ihar Shestsiuk. <a href="' + privacyUrl + '">Prywatność</a>.',
             ru: 'Данные нужны для ответа на запрос. Администратор: Ihar Shestsiuk. <a href="' + privacyUrl + '">Конфиденциальность</a>.',

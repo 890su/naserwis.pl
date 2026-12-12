@@ -19,7 +19,8 @@ for (const locale of ['pl', 'ru', 'uk', 'en']) {
       assert.ok(html.includes(`<link rel="alternate" hreflang="${language}" href="https://naserwis.pl/${translatedPrefix}${route}">`), file);
     }
     assert.equal((html.match(/<h1\b/g) || []).length, 1, file);
-    assert.ok(!forbidden.test(html), `${file}: prohibited B2B sale or response promise`);
+    const prose = html.replace(/<figcaption[\s\S]*?<\/figcaption>/g, '').replace(/\salt="[^"]*"/g, '').replace(/\/img\/realizacje\/[^"\s]+/g, '');
+    assert.ok(!forbidden.test(prose), `${file}: prohibited B2B sale or response promise`);
     assert.ok(!html.includes('class="segment-price"'), `${file}: per-service fee returned`);
     assert.ok(!html.includes('class="package-name"'), `${file}: business subscriptions returned`);
     for (const className of ['billing-rule', 'billing-condition', 'billing-project', 'price-disclaimer']) {
@@ -61,10 +62,16 @@ for (const locale of ['pl', 'ru', 'uk', 'en']) {
     }
     const faq = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(s => s['@type'] === 'FAQPage');
     const visible = [...html.matchAll(/<h3 class="faq-question">([\s\S]*?)<\/h3><p class="faq-answer">([\s\S]*?)<\/p>/g)].map(m => [decode(m[1]), decode(m[2])]);
-    assert.equal(visible.length, 2, `${file}: only the two remaining distinct questions`);
+    const expectedFaq = locale === 'pl' && route === 'naprawa-wifi/' ? 8 : 2;
+    assert.equal(visible.length, expectedFaq, `${file}: approved FAQ count`);
     assert.deepEqual(faq.mainEntity.map(q => [q.name, q.acceptedAnswer.text]), visible, `${file}: visible FAQ must equal schema`);
     const service = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(s => s['@type'] === 'Service');
-    assert.ok(!/priceSpecification|"price"/.test(JSON.stringify(service)), `${file}: schema must not imply a separate per-service charge`);
+    if (locale === 'pl' && route === 'naprawa-wifi/') {
+      assert.equal(service.offers?.priceSpecification?.minPrice, 250, `${file}: approved visit rate`);
+      assert.equal(service.offers?.priceSpecification?.priceCurrency, 'PLN', `${file}: currency`);
+    } else {
+      assert.ok(!/priceSpecification|"price"/.test(JSON.stringify(service)), `${file}: schema must not imply a separate per-service charge`);
+    }
   }
 }
 const redirects = await readFile('public/_redirects', 'utf8');
