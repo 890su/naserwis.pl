@@ -27,7 +27,7 @@ export function splitReviewModal(source,locale='pl') {
     function warm(){load().catch(()=>{});}
     if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();warm();}},{rootMargin:'600px'});observer.observe(section);}
     section.addEventListener('pointerover',warm,{once:true});section.addEventListener('focusin',warm,{once:true});
-    section.addEventListener('click',event=>{if(event.target.closest('[data-review-direct]'))warm();},true);
+    section.addEventListener('click',event=>{if(event.target.closest('.star-btn'))warm();},true);
     function closePending(){modal.classList.remove('active');document.body.style.overflow='';modal.querySelector('form')?.reset();const button=modal.querySelector('.btn-post');if(button)button.disabled=true;}
     modal.addEventListener('click',event=>{if(!ready && event.target.closest('.btn-cancel,.modal-overlay'))closePending();},true);
     document.addEventListener('keydown',event=>{if(!ready && event.key==='Escape')closePending();});

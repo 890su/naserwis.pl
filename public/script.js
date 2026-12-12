@@ -675,9 +675,6 @@
 
         if (!starButtons.length || !modal) return;
 
-        // URLs
-        const googleReviewUrl = 'https://g.page/r/CQRLc1zoW4ZaEBM/review';
-
         // Hover effect - highlight stars on the left
         starButtons.forEach((button, index) => {
             button.addEventListener('mouseenter', () => {
@@ -700,18 +697,33 @@
             });
         }
 
-        // Every rating opens the confirmed Google review form. Google's policy
-        // forbids sending only high scores there and low scores to a private form.
+        // Every rating opens the on-site form with that score filled in.
+        // The Google review link inside the form is separate and always available.
+        function showPrivateReview(rating) {
+            const ratingInput = document.getElementById('modal-rating');
+            if (ratingInput) ratingInput.value = String(rating);
+            modal.querySelectorAll('.modal-star').forEach((star, index) => {
+                star.classList.toggle('filled', index < rating);
+            });
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
         starButtons.forEach(button => {
             button.addEventListener('click', () => {
-                window.open(googleReviewUrl, '_blank', 'noopener,noreferrer');
+                const rating = parseInt(button.dataset.rating, 10);
+                if (!rating) return;
+                showPrivateReview(rating);
             });
         });
 
-        document.querySelectorAll('[data-review-direct]').forEach(button => {
-            button.addEventListener('click', () => {
-                modal.classList.add('active');
-                document.body.style.overflow = 'hidden';
+        modal.querySelectorAll('.review-google-link').forEach(link => {
+            link.addEventListener('click', () => {
+                pushMeasurementEvent('naserwis_review_google_click', {
+                    language: document.documentElement.lang || 'pl',
+                    page_path: window.location.pathname,
+                    review_rating: document.getElementById('modal-rating')?.value || ''
+                });
             });
         });
     }
