@@ -22,7 +22,7 @@ export const copy = {
       ],
       [
         "repair",
-        "Gniazda RJ45 i kable",
+        "Naprawa gniazd RJ45 i kabli",
         "Uszkodzony przewód, luźne złącze lub gniazdo bez połączenia."
       ],
       [
@@ -76,18 +76,18 @@ export const copy = {
       ]
     ],
     "home": {
-      "title": "Pomoc z Wi-Fi i internetem w Warszawie – dojazd | NaSerwis.pl",
-      "description": "Pomoc z Wi-Fi i internetem w Warszawie, 7 dni w tygodniu. W pilnych przypadkach dojazd nawet w ciągu godziny. 16 lat doświadczenia w sieciach i IT. Zadzwoń!",
-      "h1": "Pomoc z Wi-Fi, internetem i siecią w Warszawie",
-      "accent": "Technik z dojazdem do mieszkania, domu i małej firmy",
-      "intro": "Sprawdzamy, dlaczego Wi-Fi zrywa albo internet nie działa, konfigurujemy routery, układamy kable i montujemy kamery w Warszawie i okolicy."
+      "title": "Wi-Fi, sieci LAN i monitoring Warszawa | NaSerwis.pl",
+      "description": "Naprawa i konfiguracja Wi-Fi, montaż sieci LAN oraz kamer w Warszawie. Dojazd do domu lub firmy. Zakres i koszt uzgadniamy przed pracą.",
+      "h1": "Wi-Fi, sieci LAN i monitoring w Warszawie",
+      "accent": "Montaż i naprawa z dojazdem",
+      "intro": "Naprawiamy Wi-Fi i sieci LAN, konfigurujemy routery oraz montujemy kamery w Warszawie i okolicy."
     },
     "wifi": {
       "title": "Naprawa Wi-Fi i internetu Warszawa – router, Mesh | NaSerwis.pl",
-      "description": "Wi-Fi zrywa albo internet nie działa? Naprawa Wi-Fi, routera i Mesh w Warszawie. W pilnych przypadkach dojazd nawet w ciągu godziny. Gwarancja 30 dni. Zadzwoń!",
+      "description": "Wi-Fi zrywa lub nie ma internetu? Diagnoza i konfiguracja routera, AP i Mesh w Warszawie. W pilnych przypadkach możliwy dojazd w ciągu godziny.",
       "h1": "Naprawa Wi-Fi i internetu w Warszawie",
-      "accent": "Router, Mesh i zasięg – dojeżdżamy do domu, mieszkania i małej firmy",
-      "intro": "Wi-Fi zrywa, w drugim pokoju nie ma sygnału albo internet znika po zmianie routera? Przyjeżdżamy, sprawdzamy, gdzie jest przyczyna, i naprawiamy. Zakres i koszt ustalamy, zanim zaczniemy. W pilnych przypadkach dojazd nawet w ciągu godziny.",
+      "accent": "Router, Mesh i zasięg z dojazdem",
+      "intro": "Wi-Fi zrywa, w drugim pokoju nie ma sygnału albo po zmianie routera zniknął internet? Sprawdzamy przyczynę i uzgadniamy zakres oraz koszt naprawy. W pilnych przypadkach możliwy dojazd w ciągu godziny.",
       "heading": "Co sprawdzimy i ustawimy",
       "explanation": "Usterkę po stronie operatora trzeba zgłosić operatorowi. Pomożemy ustalić, czy problem dotyczy jego sieci.",
       "routerReplacement": "Po wymianie routera drukarka może przestać drukować, urządzenia smart home mogą stracić połączenie, a podgląd z kamer może przestać działać. Sprawdzamy, czy zmieniła się adresacja sieci i czy urządzenia są dostępne pod dotychczasowymi adresami IP lub nazwami. W razie potrzeby odtwarzamy przypisania adresów i lokalne nazwy urządzeń, a potem sprawdzamy, czy sprzęt działa. Możemy przywrócić poprzednią nazwę i hasło Wi‑Fi, żeby urządzenia połączyły się bez ponownej konfiguracji, albo ustawić nową sieć. Na życzenie konfigurujemy też osobną sieć Wi‑Fi dla gości.",
@@ -112,9 +112,34 @@ export const copy = {
         ],
         [
           "Czy Wi-Fi bez internetu to awaria routera?",
-          "Nie zawsze. Urządzenie może łączyć się z routerem, mimo że sam router nie ma dostępu do internetu."
+          "Urządzenie może łączyć się z routerem, który sam nie ma dostępu do internetu. Sprawdzamy przewody, ustawienia i połączenie z siecią operatora."
+        ],
+        [
+          "Ile kosztuje naprawa Wi-Fi w Warszawie?",
+          "Standardowy dojazd z pierwszą godziną pracy kosztuje od 250 zł. Krótkie zlecenie w pobliżu od 200 zł uzgadniamy osobno. Warunki i kolejne stawki podajemy w cenniku na tej stronie."
+        ],
+        [
+          "Kiedy możecie przyjechać?",
+          "Podaj lokalizację i objawy przez telefon, komunikator lub formularz. Termin ustalimy podczas kontaktu."
+        ],
+        [
+          "Po wymianie routera przestała działać drukarka albo podgląd z kamer. Naprawicie to?",
+          "Sprawdzamy adresy IP, lokalne nazwy i ustawienia Wi-Fi. W razie potrzeby przywracamy dotychczasowe ustawienia, a potem testujemy urządzenia."
+        ],
+        [
+          "Czy naprawiacie Wi-Fi także w firmie?",
+          "Tak. Dostęp do sprzętu i ewentualną przerwę w pracy uzgadniamy przed wizytą."
+        ],
+        [
+          "Co, jeśli usterka jest po stronie operatora internetu?",
+          "Pomożemy ustalić, czy problem dotyczy sieci operatora. Usterkę w jego sieci trzeba zgłosić operatorowi."
+        ],
+        [
+          "Czy dajecie gwarancję na naprawę?",
+          "Tak. Obejmuje ona wykonaną przez nas pracę. Czas i warunki podajemy w sekcji gwarancji na tej stronie."
         ]
-      ]
+      ],
+      "routerHeading": "Po wymianie routera"
     },
     "repair": {
       "title": "Naprawa sieci komputerowej Warszawa – RJ45, kable | NaSerwis.pl",
@@ -184,7 +209,40 @@ export const copy = {
     },
     "priceQuestion": "Czy do ceny godziny dochodzi opłata za usługę?",
     "businessQuestion": "Czy obsługujecie sprzęt firmowy lub biura?",
-    "audience": "Dla mieszkań, domów i organizacji. Kontakt po polsku, rosyjsku, ukraińsku i angielsku."
+    "audience": "Dla mieszkań, domów i organizacji. Kontakt po polsku, rosyjsku, ukraińsku i angielsku.",
+    "evidence": {
+      "experience": "16 lat doświadczenia w sieciach i IT.",
+      "guaranteeTitle": "Gwarancja na wykonaną pracę",
+      "guarantee": "Na wykonaną przez nas pracę dajemy 30 dni gwarancji. Jeśli wróci ta sama usterka, którą naprawialiśmy, poprawimy ją bez dodatkowej opłaty za naszą pracę.",
+      "conditions": "Gwarancja nie obejmuje uszkodzeń spowodowanych działaniem osób trzecich ani nieprawidłową eksploatacją. Sprzęt ma odrębne warunki gwarancji producenta lub sprzedawcy.",
+      "gallery": "Nasze realizacje",
+      "faults": "Przykłady usterek",
+      "galleryLabel": "Zdjęcia prac i usterek",
+      "close": "Zamknij zdjęcie",
+      "previous": "Poprzednie zdjęcie",
+      "next": "Następne zdjęcie",
+      "error": "Nie udało się wczytać zdjęcia.",
+      "original": "Otwórz oryginał",
+      "review": "Zostaw opinię w Google",
+      "form": "Formularz kontaktowy",
+      "home": "Strona główna",
+      "routerHeading": "Po wymianie routera",
+      "photos": [
+        "Punkt dostępowy Omada zamontowany przy gniazdach.",
+        "Punkty dostępowe UniFi przygotowane do montażu.",
+        "Konfiguracja punktów UniFi i switchy przed montażem.",
+        "Szafa rack z patch panelami Cat.6, FortiSwitch i FortiGate.",
+        "Szafa rack pod sufitem, zasilacze i UPS.",
+        "Linia światłowodowa ponad 1 km do transmisji wydarzenia.",
+        "Wymiana uszkodzonych dysków w rejestratorach.",
+        "Rejestrator BCS i switch PoE Edimax.",
+        "Kamera kopułkowa Hikvision na suficie.",
+        "Kamera Hikvision ColorVu na elewacji.",
+        "Uszkodzone kable skrętki przed naprawą.",
+        "Nieuporządkowana szafa rack przed pracami.",
+        "Splątane przewody w szafie rack przed pracami."
+      ]
+    }
   },
   "ru": {
     "scope": "Для частных клиентов и организаций",
@@ -208,7 +266,7 @@ export const copy = {
       ],
       [
         "repair",
-        "Розетки RJ45 и кабели",
+        "Ремонт розеток RJ45 и кабелей",
         "Повреждённый провод, плохой контакт или розетка без соединения."
       ],
       [
@@ -262,18 +320,18 @@ export const copy = {
       ]
     ],
     "home": {
-      "title": "Wi-Fi и сети в Варшаве – ремонт и монтаж | NaSerwis.pl",
-      "description": "Ремонт Wi-Fi, сетей LAN и видеонаблюдения в Варшаве. Настройка роутеров, монтаж кабелей и камер. Выезд домой или в офис. Стоимость согласуем до работы.",
-      "h1": "Wi-Fi и сети в Варшаве",
-      "accent": "Монтаж или ремонт с выездом",
-      "intro": "Ремонтируем Wi-Fi, сети LAN и видеонаблюдение. Настраиваем роутеры, прокладываем кабели и устанавливаем камеры в Варшаве и окрестностях."
+      "title": "Wi-Fi, сети LAN и видеонаблюдение в Варшаве | NaSerwis.pl",
+      "description": "Ремонт и настройка Wi-Fi, монтаж сети LAN и камер в Варшаве. Выезд домой или в организацию. Объём и стоимость согласуем до работы.",
+      "h1": "Wi-Fi, сети LAN и видеонаблюдение в Варшаве",
+      "accent": "Монтаж и ремонт с выездом",
+      "intro": "Ремонтируем Wi-Fi и сети LAN, настраиваем роутеры и устанавливаем камеры в Варшаве и окрестностях."
     },
     "wifi": {
-      "title": "Ремонт Wi-Fi в Варшаве – роутер и Mesh | NaSerwis.pl",
-      "description": "Wi-Fi обрывается или нет интернета? Диагностика и настройка роутера, AP и Mesh в Варшаве. Выезд домой или в организацию; объём и стоимость согласуем до визита.",
-      "h1": "Ремонт Wi-Fi в Варшаве",
-      "accent": "Роутер, Mesh и покрытие – с выездом",
-      "intro": "Wi-Fi обрывается, плохо ловит или нет интернета? Проверяем подключение и настраиваем роутер, AP или Mesh.",
+      "title": "Ремонт Wi-Fi и интернета в Варшаве – роутер и Mesh | NaSerwis.pl",
+      "description": "Обрывается Wi-Fi или нет интернета? Диагностика и настройка роутера, AP и Mesh в Варшаве. При срочной проблеме возможен выезд в течение часа.",
+      "h1": "Ремонт Wi-Fi и интернета в Варшаве",
+      "accent": "Роутер, Mesh и покрытие с выездом",
+      "intro": "Wi-Fi обрывается, в дальней комнате нет сигнала или после замены роутера пропал интернет? Проверим причину и согласуем объём и стоимость ремонта. При срочной проблеме возможен выезд в течение часа.",
       "heading": "Что проверим и настроим",
       "explanation": "Аварии в сети оператора устраняет оператор. Поможем определить, относится ли проблема к его сети.",
       "routerReplacement": "После замены роутера принтер может перестать печатать, устройства умного дома могут потерять связь, а просмотр камер может стать недоступен. Проверяем, изменилась ли адресация сети и доступны ли устройства по прежним IP-адресам или именам. При необходимости восстанавливаем привязки IP-адресов и локальные имена, затем проверяем работу оборудования. Можем вернуть прежнее имя и пароль Wi‑Fi, чтобы устройства подключились без повторной настройки, или настроить новую сеть. По желанию настроим отдельную гостевую сеть Wi‑Fi.",
@@ -294,13 +352,38 @@ export const copy = {
       "questions": [
         [
           "Нужно покупать новый роутер или Mesh?",
-          "Сначала проверим имеющееся оборудование. Если потребуется замена, согласуем покупку и стоимость."
+          "Сначала проверим имеющееся оборудование. Покупку предложим, если она нужна, и согласуем стоимость."
         ],
         [
           "Wi-Fi без интернета означает поломку роутера?",
-          "Не всегда. Устройство может подключаться к роутеру, даже если у самого роутера нет доступа к интернету."
+          "Устройство может подключаться к роутеру, у которого нет доступа в интернет. Проверим кабели, настройки и подключение к сети оператора."
+        ],
+        [
+          "Сколько стоит ремонт Wi-Fi в Варшаве?",
+          "Стандартный выезд с первым часом работы стоит от 250 zł. Короткую задачу поблизости от 200 zł согласуем отдельно. Условия и дальнейшие ставки указаны в прайсе на этой странице."
+        ],
+        [
+          "Когда можете приехать?",
+          "Сообщите район и симптомы по телефону, через мессенджер или форму. Время визита согласуем при обращении."
+        ],
+        [
+          "После замены роутера перестал работать принтер или просмотр камер. Поможете?",
+          "Проверим IP-адреса, локальные имена и настройки Wi-Fi. При необходимости восстановим прежние настройки и проверим устройства."
+        ],
+        [
+          "Ремонтируете Wi-Fi в организациях?",
+          "Да. Доступ к оборудованию и возможный перерыв в работе согласуем до визита."
+        ],
+        [
+          "Что делать, если сбой в сети оператора?",
+          "Поможем определить, относится ли проблема к сети оператора. О сбое в его сети нужно сообщить оператору."
+        ],
+        [
+          "Есть гарантия на ремонт?",
+          "Да. Она распространяется на выполненную нами работу. Срок и условия указаны в разделе гарантии на этой странице."
         ]
-      ]
+      ],
+      "routerHeading": "После замены роутера"
     },
     "repair": {
       "title": "Ремонт сети LAN, розеток и кабелей — Варшава | NaSerwis.pl",
@@ -370,7 +453,40 @@ export const copy = {
     },
     "priceQuestion": "К стоимости часа добавляется плата за услугу?",
     "businessQuestion": "Вы обслуживаете офисы или оборудование компаний?",
-    "audience": "Для квартир, домов и организаций. Общаемся по-польски, по-русски, по-украински и по-английски."
+    "audience": "Для квартир, домов и организаций. Общаемся по-польски, по-русски, по-украински и по-английски.",
+    "evidence": {
+      "experience": "16 лет опыта работы с сетями и IT.",
+      "guaranteeTitle": "Гарантия на выполненную работу",
+      "guarantee": "Даём 30 дней гарантии на выполненную нами работу. Если вернётся та же неисправность, которую мы устраняли, исправим её без дополнительной оплаты нашей работы.",
+      "conditions": "Гарантия не распространяется на повреждения из-за действий третьих лиц и неправильной эксплуатации. На оборудование действуют отдельные условия гарантии производителя или продавца.",
+      "gallery": "Примеры наших работ",
+      "faults": "Примеры неисправностей",
+      "galleryLabel": "Фотографии работ и неисправностей",
+      "close": "Закрыть фото",
+      "previous": "Предыдущее фото",
+      "next": "Следующее фото",
+      "error": "Не удалось загрузить фото.",
+      "original": "Открыть оригинал",
+      "review": "Оставить отзыв в Google",
+      "form": "Контактная форма",
+      "home": "Главная",
+      "routerHeading": "После замены роутера",
+      "photos": [
+        "Точка доступа Omada рядом с розетками.",
+        "Точки доступа UniFi подготовлены к монтажу.",
+        "Настройка точек UniFi и коммутаторов перед монтажом.",
+        "Шкаф с патч-панелями Cat.6, FortiSwitch и FortiGate.",
+        "Сетевой шкаф под потолком, блоки питания и ИБП.",
+        "Оптоволоконная линия более 1 км для трансляции мероприятия.",
+        "Замена неисправных дисков в видеорегистраторах.",
+        "Видеорегистратор BCS и PoE-коммутатор Edimax.",
+        "Купольная камера Hikvision на потолке.",
+        "Камера Hikvision ColorVu на фасаде.",
+        "Повреждённые кабели витой пары до ремонта.",
+        "Неупорядоченный сетевой шкаф до начала работ.",
+        "Спутанные кабели в сетевом шкафу до начала работ."
+      ]
+    }
   },
   "uk": {
     "scope": "Для приватних клієнтів і організацій",
@@ -394,7 +510,7 @@ export const copy = {
       ],
       [
         "repair",
-        "Розетки RJ45 і кабелі",
+        "Ремонт розеток RJ45 і кабелів",
         "Пошкоджений провід, поганий контакт або розетка без з’єднання."
       ],
       [
@@ -448,18 +564,18 @@ export const copy = {
       ]
     ],
     "home": {
-      "title": "Wi-Fi та мережі у Варшаві – ремонт і монтаж | NaSerwis.pl",
-      "description": "Ремонт Wi-Fi, мереж LAN і відеоспостереження у Варшаві. Налаштування роутерів, монтаж кабелів і камер. Виїзд додому або в офіс. Вартість узгоджуємо до роботи.",
-      "h1": "Wi-Fi та мережі у Варшаві",
-      "accent": "Монтаж або ремонт з виїздом",
-      "intro": "Ремонтуємо Wi-Fi, мережі LAN і відеоспостереження. Налаштовуємо роутери, прокладаємо кабелі та встановлюємо камери у Варшаві й околицях."
+      "title": "Wi-Fi, мережі LAN та відеоспостереження у Варшаві | NaSerwis.pl",
+      "description": "Ремонт і налаштування Wi-Fi, монтаж мережі LAN та камер у Варшаві. Виїзд додому або в організацію. Обсяг і вартість погоджуємо до роботи.",
+      "h1": "Wi-Fi, мережі LAN та відеоспостереження у Варшаві",
+      "accent": "Монтаж і ремонт із виїздом",
+      "intro": "Ремонтуємо Wi-Fi та мережі LAN, налаштовуємо роутери й установлюємо камери у Варшаві та околицях."
     },
     "wifi": {
-      "title": "Ремонт Wi-Fi у Варшаві – роутер і Mesh | NaSerwis.pl",
-      "description": "Wi-Fi обривається або немає інтернету? Діагностика й налаштування роутера, AP та Mesh у Варшаві. Виїзд додому чи в організацію; обсяг і вартість погодимо до візиту.",
-      "h1": "Ремонт Wi-Fi у Варшаві",
-      "accent": "Роутер, Mesh і покриття – з виїздом",
-      "intro": "Wi-Fi обривається, погано ловить або немає інтернету? Перевіряємо підключення й налаштовуємо роутер, AP або Mesh.",
+      "title": "Ремонт Wi-Fi та інтернету у Варшаві – роутер і Mesh | NaSerwis.pl",
+      "description": "Wi-Fi обривається або немає інтернету? Діагностика й налаштування роутера, AP і Mesh у Варшаві. За термінової проблеми можливий виїзд протягом години.",
+      "h1": "Ремонт Wi-Fi та інтернету у Варшаві",
+      "accent": "Роутер, Mesh і покриття з виїздом",
+      "intro": "Wi-Fi обривається, у дальній кімнаті немає сигналу або після заміни роутера зник інтернет? Перевіримо причину й погодимо обсяг та вартість ремонту. За термінової проблеми можливий виїзд протягом години.",
       "heading": "Що перевіримо й налаштуємо",
       "explanation": "Аварії в мережі оператора усуває оператор. Допоможемо визначити, чи стосується проблема його мережі.",
       "routerReplacement": "Після заміни роутера принтер може перестати друкувати, пристрої розумного дому можуть втратити зв’язок, а перегляд камер може стати недоступним. Перевіряємо, чи змінилася адресація мережі та чи доступні пристрої за попередніми IP-адресами або іменами. За потреби відновлюємо прив’язки IP-адрес і локальні імена, а потім перевіряємо роботу обладнання. Можемо повернути попередню назву й пароль Wi‑Fi, щоб пристрої підключилися без повторного налаштування, або налаштувати нову мережу. За бажанням налаштуємо окрему гостьову мережу Wi‑Fi.",
@@ -480,13 +596,38 @@ export const copy = {
       "questions": [
         [
           "Потрібно купувати новий роутер або Mesh?",
-          "Спочатку перевіримо наявне обладнання. Якщо потрібна заміна, погодимо купівлю та вартість."
+          "Спочатку перевіримо наявне обладнання. Купівлю запропонуємо, якщо вона потрібна, і погодимо вартість."
         ],
         [
-          "Wi-Fi без інтернету означає поломку роутера?",
-          "Не завжди. Пристрій може підключатися до роутера, навіть якщо сам роутер не має доступу до інтернету."
+          "Wi-Fi без інтернету означає несправність роутера?",
+          "Пристрій може підключатися до роутера, який сам не має доступу до інтернету. Перевіримо кабелі, налаштування та підключення до мережі оператора."
+        ],
+        [
+          "Скільки коштує ремонт Wi-Fi у Варшаві?",
+          "Стандартний виїзд із першою годиною роботи коштує від 250 zł. Коротку задачу поблизу від 200 zł погоджуємо окремо. Умови й подальші ставки наведені в прайсі на цій сторінці."
+        ],
+        [
+          "Коли можете приїхати?",
+          "Повідомте район і симптоми телефоном, через месенджер або форму. Час візиту погодимо під час звернення."
+        ],
+        [
+          "Після заміни роутера перестав працювати принтер або перегляд камер. Допоможете?",
+          "Перевіримо IP-адреси, локальні імена й налаштування Wi-Fi. За потреби відновимо попередні налаштування та перевіримо пристрої."
+        ],
+        [
+          "Ремонтуєте Wi-Fi в організаціях?",
+          "Так. Доступ до обладнання й можливу перерву в роботі погоджуємо до візиту."
+        ],
+        [
+          "Що робити, якщо збій у мережі оператора?",
+          "Допоможемо визначити, чи стосується проблема мережі оператора. Про збій у його мережі потрібно повідомити оператору."
+        ],
+        [
+          "Чи є гарантія на ремонт?",
+          "Так. Вона поширюється на виконану нами роботу. Строк та умови наведені в розділі гарантії на цій сторінці."
         ]
-      ]
+      ],
+      "routerHeading": "Після заміни роутера"
     },
     "repair": {
       "title": "Ремонт мережі LAN, розеток і кабелів — Варшава | NaSerwis.pl",
@@ -556,7 +697,40 @@ export const copy = {
     },
     "priceQuestion": "До вартості години додається плата за послугу?",
     "businessQuestion": "Ви обслуговуєте офіси або обладнання компаній?",
-    "audience": "Для квартир, будинків і організацій. Спілкуємося польською, російською, українською й англійською."
+    "audience": "Для квартир, будинків і організацій. Спілкуємося польською, російською, українською й англійською.",
+    "evidence": {
+      "experience": "16 років досвіду роботи з мережами та IT.",
+      "guaranteeTitle": "Гарантія на виконану роботу",
+      "guarantee": "Надаємо 30 днів гарантії на виконану нами роботу. Якщо повернеться та сама несправність, яку ми усували, виправимо її без додаткової оплати нашої роботи.",
+      "conditions": "Гарантія не поширюється на пошкодження через дії третіх осіб та неправильну експлуатацію. На обладнання діють окремі умови гарантії виробника або продавця.",
+      "gallery": "Приклади наших робіт",
+      "faults": "Приклади несправностей",
+      "galleryLabel": "Фотографії робіт і несправностей",
+      "close": "Закрити фото",
+      "previous": "Попереднє фото",
+      "next": "Наступне фото",
+      "error": "Не вдалося завантажити фото.",
+      "original": "Відкрити оригінал",
+      "review": "Залишити відгук у Google",
+      "form": "Контактна форма",
+      "home": "Головна",
+      "routerHeading": "Після заміни роутера",
+      "photos": [
+        "Точка доступу Omada біля розеток.",
+        "Точки доступу UniFi підготовлені до монтажу.",
+        "Налаштування точок UniFi та комутаторів перед монтажем.",
+        "Шафа з патч-панелями Cat.6, FortiSwitch і FortiGate.",
+        "Мережева шафа під стелею, блоки живлення та ДБЖ.",
+        "Оптоволоконна лінія понад 1 км для трансляції заходу.",
+        "Заміна несправних дисків у відеореєстраторах.",
+        "Відеореєстратор BCS та PoE-комутатор Edimax.",
+        "Купольна камера Hikvision на стелі.",
+        "Камера Hikvision ColorVu на фасаді.",
+        "Пошкоджені кабелі витої пари до ремонту.",
+        "Невпорядкована мережева шафа до початку робіт.",
+        "Сплутані кабелі в мережевій шафі до початку робіт."
+      ]
+    }
   },
   "en": {
     "scope": "For individuals and organisations",
@@ -580,7 +754,7 @@ export const copy = {
       ],
       [
         "repair",
-        "RJ45 sockets and cables",
+        "RJ45 socket and cable repair",
         "A damaged cable, loose connector or socket with no connection."
       ],
       [
@@ -634,18 +808,18 @@ export const copy = {
       ]
     ],
     "home": {
-      "title": "Wi-Fi and networks Warsaw – repair and installation | NaSerwis.pl",
-      "description": "Wi-Fi, LAN and CCTV services in Warsaw. Router setup, cabling and camera installation. Home and business visits. We agree the cost before work starts.",
-      "h1": "Wi-Fi and networks in Warsaw",
-      "accent": "Installation or repair on site",
-      "intro": "We repair Wi-Fi, LAN networks and CCTV. Router setup, cabling and camera installation in Warsaw and nearby areas."
+      "title": "Wi-Fi, LAN networks and CCTV in Warsaw | NaSerwis.pl",
+      "description": "Wi-Fi repair and setup, LAN cabling and camera installation in Warsaw. Home and business visits. Scope and cost agreed before work starts.",
+      "h1": "Wi-Fi, LAN networks and CCTV in Warsaw",
+      "accent": "Installation and repair with on-site visits",
+      "intro": "We repair Wi-Fi and LAN networks, configure routers and install cameras in Warsaw and nearby areas."
     },
     "wifi": {
-      "title": "Wi-Fi repair Warsaw – router and Mesh setup | NaSerwis.pl",
-      "description": "Wi-Fi drops or has no internet? Router, AP and Mesh diagnosis and setup in Warsaw. Home and business visits; scope and cost agreed before the visit.",
-      "h1": "Wi-Fi repair in Warsaw",
-      "accent": "Router, Mesh and coverage – on-site visits",
-      "intro": "Wi-Fi drops, has weak coverage or no internet? We check the connection and set up your router, AP or Mesh.",
+      "title": "Wi-Fi and internet repair Warsaw – router and Mesh | NaSerwis.pl",
+      "description": "Wi-Fi drops or has no internet? Router, AP and Mesh diagnosis and setup in Warsaw. Urgent visits may be possible within an hour.",
+      "h1": "Wi-Fi and internet repair in Warsaw",
+      "accent": "Router, Mesh and coverage with on-site support",
+      "intro": "Wi-Fi drops, a distant room has no signal, or the internet stopped working after a router change? We check the cause and agree the scope and cost of repair. Urgent visits may be possible within an hour.",
       "heading": "What we check and configure",
       "explanation": "Provider network faults must be fixed by the provider. We help identify whether the problem is on their side.",
       "routerReplacement": "After a router replacement, your printer may stop printing, smart home devices may go offline, and you may lose access to your camera feeds. We check whether the network addressing changed and whether devices are reachable at their previous IP addresses or local names. Where needed, we restore address reservations and local names, then check that the devices work. We can restore your previous Wi‑Fi name and password so devices reconnect without being set up again, or configure a new network. We can also set up a separate guest Wi‑Fi network on request.",
@@ -666,13 +840,38 @@ export const copy = {
       "questions": [
         [
           "Do I need a new router or Mesh?",
-          "We check your existing equipment first. If replacement is needed, we agree the purchase and cost."
+          "We check your existing equipment first. We suggest a purchase if needed and agree the cost."
         ],
         [
           "Does Wi-Fi without internet mean the router is broken?",
-          "Not always. A device can connect to the router even when the router itself has no internet access."
+          "A device can connect to a router that has no internet access itself. We check cables, settings and the connection to the provider’s network."
+        ],
+        [
+          "How much does Wi-Fi repair in Warsaw cost?",
+          "A standard visit with the first hour starts at 250 PLN. A short job nearby from 200 PLN is agreed separately. Conditions and further rates are shown in the pricing on this page."
+        ],
+        [
+          "When can you visit?",
+          "Send your location and symptoms by phone, messenger or the form. We will agree a time when you contact us."
+        ],
+        [
+          "My printer or camera feeds stopped working after a router change. Can you help?",
+          "We check IP addresses, local names and Wi-Fi settings. Where needed, we restore the previous settings and test the devices."
+        ],
+        [
+          "Do you also repair business Wi-Fi?",
+          "Yes. Equipment access and any work interruption are agreed before the visit."
+        ],
+        [
+          "What if the fault is in the internet provider’s network?",
+          "We help identify whether the problem is in the provider’s network. Faults in that network must be reported to the provider."
+        ],
+        [
+          "Do you provide a repair guarantee?",
+          "Yes. It covers the work we carry out. The duration and conditions are set out in the guarantee section on this page."
         ]
-      ]
+      ],
+      "routerHeading": "After a router replacement"
     },
     "repair": {
       "title": "LAN network, socket and cable repair — Warsaw | NaSerwis.pl",
@@ -742,6 +941,39 @@ export const copy = {
     },
     "priceQuestion": "Is a service fee added to the hourly rate?",
     "businessQuestion": "Do you serve offices or company equipment?",
-    "audience": "For flats, houses and organisations. Contact us in Polish, Russian, Ukrainian or English."
+    "audience": "For flats, houses and organisations. Contact us in Polish, Russian, Ukrainian or English.",
+    "evidence": {
+      "experience": "16 years of experience in networks and IT.",
+      "guaranteeTitle": "Guarantee on our work",
+      "guarantee": "We provide a 30-day guarantee on the work we carry out. If the same fault that we repaired returns, we will correct it with no additional charge for our labour.",
+      "conditions": "The guarantee excludes damage caused by third parties or improper use. Equipment has separate manufacturer or seller guarantee terms.",
+      "gallery": "Examples of our work",
+      "faults": "Examples of faults",
+      "galleryLabel": "Photos of our work and faults",
+      "close": "Close photo",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "error": "The photo could not load.",
+      "original": "Open original",
+      "review": "Leave a review on Google",
+      "form": "Contact form",
+      "home": "Home",
+      "routerHeading": "After a router replacement",
+      "photos": [
+        "Omada access point mounted beside the sockets.",
+        "UniFi access points prepared for installation.",
+        "Configuring UniFi access points and switches before installation.",
+        "Rack with Cat.6 patch panels, FortiSwitch and FortiGate.",
+        "Ceiling-mounted rack, power supplies and UPS.",
+        "Over 1 km of fibre for an event broadcast.",
+        "Replacing failed drives in CCTV recorders.",
+        "BCS recorder and Edimax PoE switch.",
+        "Hikvision dome camera on a ceiling.",
+        "Hikvision ColorVu camera on a facade.",
+        "Damaged twisted-pair cables before repair.",
+        "Untidy network rack before work.",
+        "Tangled cables in a rack before work."
+      ]
+    }
   }
 };

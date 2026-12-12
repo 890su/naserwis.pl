@@ -29,7 +29,9 @@ for (const [locale, c] of Object.entries(businessCopy)) {
   for (const [slug, service] of [['', c.hub], ...Object.entries(c.services)]) {
     const path = businessPath(locale, slug);
     const url = `https://naserwis.pl${path}`;
-    let html = template;
+    let html = template
+      .replace(/\s*<!-- SERVICE EVIDENCE START -->[\s\S]*?<!-- SERVICE EVIDENCE END -->\s*/g, '\n')
+      .replace(/<script\b[^>]*src="\/realizacje\.js"[^>]*><\/script>/g, '');
     html = html.replace(/<body\b[^>]*>/, `<body class="business-page" data-business-service="${slug || 'hub'}">`);
     html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(service.title)}</title>`);
     html = html.replace(/<meta\s+(name|property)="(title|og:title|twitter:title)"\s+content="[^"]*">/g, (_, attr, name) => `<meta ${attr}="${name}" content="${esc(service.title)}">`);

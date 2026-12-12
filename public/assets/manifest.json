@@ -1,5 +1,5 @@
 {
-  "/assets/site-be5afdd447a9791f.css": {
+  "/assets/site-844a6c16d5d64da2.css": {
     "type": "css",
     "sources": [
       "/redesign.css?v=20261015"
@@ -8,7 +8,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-0441914264b190b1.css": {
+  "/assets/site-0e354d25181ecc83.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261009-home1",
@@ -34,7 +34,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>"
     ]
   },
-  "/assets/site-2cd85a73f8c7a70a.css": {
+  "/assets/site-3049014fc79b7dcf.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -100,7 +100,7 @@
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-b067362cc8233565.css": {
+  "/assets/site-a00c7c281e81f255.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -127,13 +127,14 @@
     "tags": [],
     "locale": "en"
   },
-  "/assets/site-366d238144451bb2.js": {
+  "/assets/site-ca8eace0fed79172.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/home-photo.js",
       "/enquiry.js"
     ],
@@ -142,11 +143,12 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/home-photo.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-ab7bd4b573734dfc.css": {
+  "/assets/site-b0cb107685dfd4d8.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -165,13 +167,14 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-2c018013e5a7c13b.js": {
+  "/assets/site-d6124176c37fbaab.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -179,16 +182,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-0ca702506d3e3075.js": {
+  "/assets/site-48c39e51cc39f65f.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -196,16 +201,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-aab86871317b6ede.js": {
+  "/assets/site-3a1ba416d0023879.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -213,10 +220,11 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-c0122eddb5f183b7.css": {
+  "/assets/site-aa2bbd5d133fd6c3.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -248,7 +256,7 @@
       "<script src=\"/guides.js?v=20261010-guide3\" defer></script>"
     ]
   },
-  "/assets/site-88b4a9ba63e82e6b.css": {
+  "/assets/site-5173d576c535569b.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -269,7 +277,7 @@
       "<link rel=\"stylesheet\" href=\"/redesign.css?v=20261015\">"
     ]
   },
-  "/assets/site-79cc838d4fe9539c.css": {
+  "/assets/site-c29b94d1e3194d5a.css": {
     "type": "css",
     "sources": [
       "/styles.css?v=20261010-guide3",
@@ -311,13 +319,14 @@
     "tags": [],
     "locale": "pl"
   },
-  "/assets/site-1adfe06251d76e89.js": {
+  "/assets/site-5f58a1404a79997f.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/home-photo.js",
       "/enquiry.js"
     ],
@@ -326,17 +335,19 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/home-photo.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-d8713522a2864e41.js": {
+  "/assets/site-f55a116326717021.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -344,16 +355,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-a8144e2d466ad11f.js": {
+  "/assets/site-f5d01034d7f31cfe.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -361,16 +374,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-4f98b18a6f95dbec.js": {
+  "/assets/site-db7cf3072eac0ccf.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -378,6 +393,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
@@ -449,13 +465,14 @@
     "tags": [],
     "locale": "ru"
   },
-  "/assets/site-2ceb5660666e22fd.js": {
+  "/assets/site-bbdaf2f9e4b5309d.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/home-photo.js",
       "/enquiry.js"
     ],
@@ -464,17 +481,19 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/home-photo.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-b8d41479ffba44c1.js": {
+  "/assets/site-c141c085fa8de105.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -482,16 +501,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-e6dac730e179f3ab.js": {
+  "/assets/site-cf46f72b80d6f4d0.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -499,16 +520,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-d2408ebcd8e50294.js": {
+  "/assets/site-8ba26da10e969258.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -516,6 +539,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
@@ -587,13 +611,14 @@
     "tags": [],
     "locale": "uk"
   },
-  "/assets/site-9c7df2b97aa1a389.js": {
+  "/assets/site-cf940a405cc40606.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/home-photo.js",
       "/enquiry.js"
     ],
@@ -602,17 +627,19 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/home-photo.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-6957d39daab51bcd.js": {
+  "/assets/site-d256079ec1a66d9e.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -620,16 +647,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-5e8ef39535ff4cc1.js": {
+  "/assets/site-873f5e351dc87b1f.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -637,16 +666,18 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },
-  "/assets/site-6612e160620d9d7a.js": {
+  "/assets/site-a78f93627f6baa9c.js": {
     "type": "js",
     "sources": [
       "/site-config.js",
       "/consent.js?v=20261009-home1",
       "/script.js?v=20261010-guide3",
       "/contact-ui.js?v=20261009-home1",
+      "/realizacje.js",
       "/enquiry.js"
     ],
     "tags": [
@@ -654,6 +685,7 @@
       "<script src=\"/consent.js?v=20261009-home1\"></script>",
       "<script src=\"/script.js?v=20261010-guide3\"></script>",
       "<script src=\"/contact-ui.js?v=20261009-home1\"></script>",
+      "<script defer src=\"/realizacje.js\"></script>",
       "<script defer src=\"/enquiry.js\"></script>"
     ]
   },

@@ -15,7 +15,9 @@ for(const prefix of ['', 'ru/', 'uk/', 'en/']){
    await page.addInitScript(()=>localStorage.setItem('naserwis_consent_v1',JSON.stringify({version:1,analytics:false,marketing:false,support:false})));
    await page.route(/googletagmanager|google-analytics|chatwoot|ai\.czait\.pl/,route=>route.abort());
    await page.goto('/'+prefix);
-   await expect(page.locator('main>section:not(.mobile-enquiry-slot)')).toHaveCount(6);
+   await expect(page.locator('main>section:not(.mobile-enquiry-slot)')).toHaveCount(8);
+   await expect(page.locator('main>.service-gallery')).toHaveCount(1);
+   await expect(page.locator('main>.service-guarantee')).toHaveCount(1);
    await expect(page.locator('#hero-form')).toBeVisible();
    await expect(page.locator('#final-form')).toHaveCount(0);
    await expect(page.locator('.home-more,.home-disclosure,.home-service-catalog')).toHaveCount(0);

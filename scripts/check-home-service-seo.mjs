@@ -62,16 +62,12 @@ for (const locale of ['pl', 'ru', 'uk', 'en']) {
     }
     const faq = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(s => s['@type'] === 'FAQPage');
     const visible = [...html.matchAll(/<h3 class="faq-question">([\s\S]*?)<\/h3><p class="faq-answer">([\s\S]*?)<\/p>/g)].map(m => [decode(m[1]), decode(m[2])]);
-    const expectedFaq = locale === 'pl' && route === 'naprawa-wifi/' ? 8 : 2;
+    const type = route === 'naprawa-wifi/' ? 'wifi' : route === 'naprawa-sieci/' ? 'repair' : 'install';
+    const expectedFaq = copy[locale][type].questions.length;
     assert.equal(visible.length, expectedFaq, `${file}: approved FAQ count`);
     assert.deepEqual(faq.mainEntity.map(q => [q.name, q.acceptedAnswer.text]), visible, `${file}: visible FAQ must equal schema`);
     const service = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(s => s['@type'] === 'Service');
-    if (locale === 'pl' && route === 'naprawa-wifi/') {
-      assert.equal(service.offers?.priceSpecification?.minPrice, 250, `${file}: approved visit rate`);
-      assert.equal(service.offers?.priceSpecification?.priceCurrency, 'PLN', `${file}: currency`);
-    } else {
-      assert.ok(!/priceSpecification|"price"/.test(JSON.stringify(service)), `${file}: schema must not imply a separate per-service charge`);
-    }
+    assert.ok(!/priceSpecification|"price"/.test(JSON.stringify(service)), `${file}: rates and conditions belong in the visible price list`);
   }
 }
 const redirects = await readFile('public/_redirects', 'utf8');

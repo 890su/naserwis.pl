@@ -8,6 +8,8 @@ import { applyRedesign } from './apply-redesign.mjs';
 import { localizeRuntime } from './localize-runtime.mjs';
 import { splitReviewModal } from './review-modal-runtime.mjs';
 import { applyBranding, brandSocialPath } from './apply-branding.mjs';
+import { applyServiceEvidence, applyReviewActions } from './service-evidence.mjs';
+import { copy } from './home-service-copy.mjs';
 
 // Both passes write shared HTML, so finish tool relocation before rebuilding headers.
 await import('./apply-tool-navigation.mjs');
@@ -131,6 +133,8 @@ async function processDirectory(directory) {
     html = html.replace(/(<footer\b[\s\S]*?<\/footer>)/g, block => block.replace(/<h4\b/g, '<h3').replace(/<\/h4>/g, '</h3>'));
     html = html.replace(/<a([^>]*?) href="mailto:([^"<>]+)" itemprop="email"([^>]*)>/g, '<meta itemprop="email" content="$2"><a$1 href="mailto:$2"$3>');
     const locale = html.match(/<html[^>]*lang="([a-z]+)/)?.[1] || 'pl';
+    html = applyServiceEvidence(html, file);
+    html = applyReviewActions(html, locale);
     html = html.replace(/(<form\b[^>]*>)([\s\S]*?)(<\/form>)/g, (form, start, body, end) => {
       if (!body.includes('name="phone"') || body.includes('class="form-privacy-notice"')) return form;
       const prefix = locale === 'pl' ? '' : '/' + locale;
@@ -153,6 +157,7 @@ async function processDirectory(directory) {
         if (item['@type'] === 'LocalBusiness') {
           delete item.inLanguage;
           item.image = `https://naserwis.pl${brandSocialPath}`;
+          item.description = copy[locale].home.intro;
         }
         for (const value of Object.values(item)) if (Array.isArray(value)) value.forEach(visit); else visit(value);
       }
@@ -188,6 +193,13 @@ async function processDirectory(directory) {
 await processDirectory('public');
 await writeFile(`${output}/manifest.json`, JSON.stringify(manifest, null, 2) + '\n');
 
-// Content generators own lastmod. A layout/asset rebuild is not a significant
-// content change and must not advance sitemap dates based on HTML commit time.
+// Only the pages with the revised service copy and evidence receive this date.
+// Asset rebuilds keep the same content revision date.
+const sitemapPath = 'public/sitemap.xml';
+const sitemap = await readFile(sitemapPath, 'utf8');
+const serviceUrl = /^https:\/\/naserwis\.pl\/(?:(?:ru|uk|en)\/)?(?:(?:naprawa-wifi|naprawa-sieci|montaz-sieci|serwis-monitoringu)\/)?$/;
+await writeFile(sitemapPath, sitemap.replace(/<url>[\s\S]*?<\/url>/g, entry => {
+  const url = entry.match(/<loc>([^<]+)<\/loc>/)?.[1];
+  return serviceUrl.test(url || '') ? entry.replace(/<lastmod>[^<]+<\/lastmod>/, '<lastmod>2026-12-12</lastmod>') : entry;
+}));
 console.log('Technical SEO prepared: self-hosted fonts, CSS/deferred JS bundles, consent-gated tags, accessible markup, schema and social assets; recorded sitemap dates preserved.');
