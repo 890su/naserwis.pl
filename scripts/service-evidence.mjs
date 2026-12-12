@@ -43,7 +43,7 @@ export function applyServiceEvidence(html, file) {
   const route = routeMatch[2] || '';
   const c = copy[locale];
   const e = c.evidence;
-  const legacy = /<section\b[^>]*class="week1-(?:trust|steps|guarantee|area|realizacje|quotes)\b[^>]*>/;
+  const legacy = /<section\b[^>]*class="week1-(?:trust|steps|guarantee|area|realizacje|quotes|examples)\b[^>]*>/;
   for (let match; (match = legacy.exec(html));) html = removeSection(html, match.index);
   html = html.replace(/<div class="week1-feature-photo">[\s\S]*?<\/figure><\/div>/g, '');
   html = html.replace(/\s*<!-- SERVICE EVIDENCE START -->[\s\S]*?<!-- SERVICE EVIDENCE END -->\s*/g, '\n');

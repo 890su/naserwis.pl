@@ -70,6 +70,16 @@ for (const locale of ['pl', 'ru', 'uk', 'en']) {
     assert.ok(!/priceSpecification|"price"/.test(JSON.stringify(service)), `${file}: rates and conditions belong in the visible price list`);
   }
 }
+// Every published project photo must belong to the shared lightbox gallery.
+for (const prefix of ['', 'ru/', 'uk/', 'en/']) {
+  for (const [route, count] of [['', 3], ['naprawa-wifi/', 3], ['naprawa-sieci/', 3], ['montaz-sieci/', 3], ['serwis-monitoringu/', 4]]) {
+    const file = 'public/' + prefix + route + 'index.html';
+    const html = await readFile(file, 'utf8');
+    assert.equal((html.match(/data-photo-gallery/g) || []).length, 1, file + ': one shared gallery');
+    assert.equal((html.match(/<figure class="realizacja">/g) || []).length, count, file + ': no duplicate legacy photos');
+    assert.ok(!html.includes('class="week1-examples"'), file + ': legacy fault block removed');
+  }
+}
 const redirects = await readFile('public/_redirects', 'utf8');
 for (const line of redirects.trim().split(/\r?\n/)) {
   const [from, to, status] = line.split(/\s+/);
