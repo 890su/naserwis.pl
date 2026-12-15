@@ -187,6 +187,8 @@ async function processDirectory(directory) {
     html = html.replace(/(<head>)([\s\S]*?)(<\/head>)/, (_, start, head, end) => start + head.replace(/^[ \t]+$/gm, '').replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, '\n\n') + end);
     html = html.replace(/(?:\n[ \t]*)+(?=<script defer src="\/assets\/site-)/g, '\n');
     html = html.replace(/(?:\n[ \t]*)+(?=<\/body>)/g, '\n');
+    // Removing generated sections must not accumulate empty section boundaries.
+    html = html.replace(/\n[ \t]*\n(?:[ \t]*\n)+(?=[ \t]*(?:<!--|<\/?(?:section|main|aside)\b))/g, '\n\n');
     await writeFile(file, html);
   }
 }
@@ -200,6 +202,7 @@ const sitemap = await readFile(sitemapPath, 'utf8');
 const serviceUrl = /^https:\/\/naserwis\.pl\/(?:(?:ru|uk|en)\/)?(?:(?:naprawa-wifi|naprawa-sieci|montaz-sieci|serwis-monitoringu)\/)?$/;
 await writeFile(sitemapPath, sitemap.replace(/<url>[\s\S]*?<\/url>/g, entry => {
   const url = entry.match(/<loc>([^<]+)<\/loc>/)?.[1];
-  return serviceUrl.test(url || '') ? entry.replace(/<lastmod>[^<]+<\/lastmod>/, '<lastmod>2026-12-12</lastmod>') : entry;
+  const date = /^https:\/\/naserwis\.pl\/(?:(?:ru|uk|en)\/)?(?:naprawa-sieci|montaz-sieci)\/$/.test(url || '') ? '2026-12-15' : '2026-12-12';
+  return serviceUrl.test(url || '') ? entry.replace(/<lastmod>[^<]+<\/lastmod>/, '<lastmod>' + date + '</lastmod>') : entry;
 }));
 console.log('Technical SEO prepared: self-hosted fonts, CSS/deferred JS bundles, consent-gated tags, accessible markup, schema and social assets; recorded sitemap dates preserved.');

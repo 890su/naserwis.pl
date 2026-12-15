@@ -34,6 +34,7 @@ const protectedFiles = ['public/robots.txt', 'public/_redirects', 'public/site-c
 // Existing title/description/H1, canonical/hreflang, FAQ and Service facts are retained.
 // Canonicals and reciprocal hreflang are preserved; original fixture is immutable.
 const reviewedPageHashes = {
+  // 2026-12-15 requested LAN refinement: visible FAQ and FAQPage updated in eight locales; metadata, Service, URLs and tracking preserved.
   // 2026-12-12 approved refinement: broad home scope, localized Wi-Fi copy, factual evidence and service breadcrumbs.
   // 2026-12-12 owner-approved week-1 copy: PL titles, H1, Wi-Fi FAQ, guarantee and shared LocalBusiness identity (area, hours, GBP sameAs). Canonicals and hreflang unchanged. Enquiry forms untouched.
   // 2026-11-05 Seobility fixes: shorter homepage descriptions and matching LocalBusiness summaries.
@@ -48,20 +49,20 @@ const reviewedPageHashes = {
   // 2026-10-16 owner-approved shorter homepage H1 in all four languages ("... / Montaż lub naprawa z dojazdem").
   "public/index.html": "6472babf4b6546404ffe92f0120c4c7e81c6d12f0eae116a4e6c46d3fe09871e",
   "public/naprawa-wifi/index.html": "87e898cf64c849064179270349da8a3c76f3b4c00d8fad985a8cf9b9ecd736ab",
-  "public/naprawa-sieci/index.html": "58985e1cecb60ce48358cd1b3870f986a2a5541371cce613494879b00f769c96",
-  "public/montaz-sieci/index.html": "f6af50b35f5f754b1ee0ac6419d9055b402817fdfa787fc58ff8ee181181d599",
+  "public/naprawa-sieci/index.html": "724fe9e59b0310413e6343d78dda0667522c51149aa4d0a3b09d91b056e62aa6",
+  "public/montaz-sieci/index.html": "5526a3cdbe452499f0e4fb97b1d19a1a68219b4d3d8ef19d27fbd97a6420784c",
   "public/ru/index.html": "91a86701a2ba26a79e40ceda099705d17aa03a7fea05c93b37db00f5b02fb933",
   "public/ru/naprawa-wifi/index.html": "80157e93055bc700fea7fd151f5fad0c4a81565d60a036be180e3177efba3375",
-  "public/ru/naprawa-sieci/index.html": "df8f64364d86d6e273fbb5110c849087f951e0b5cca6529809b9730a3c0ce9bf",
-  "public/ru/montaz-sieci/index.html": "72ea5799ed8eedc174f6091c872f526468062c26de098ff8cb539d302d632ab1",
+  "public/ru/naprawa-sieci/index.html": "f918d13387649b0467be8451999237d033fee951a52daa4307f845d9ed0395db",
+  "public/ru/montaz-sieci/index.html": "f6f82a5b1a46b7efea3193b6d213bcf1dd61af4f77299ff0d8625287a857eead",
   "public/uk/index.html": "65fa644842ae8f8c2e3e4280d15f6165c77a6b91b089e9a5d4a620887a011570",
   "public/uk/naprawa-wifi/index.html": "c359d1359aad71007baa5b1e1fdcf4c1f7b277e5c52a34cde68431b90845cd75",
-  "public/uk/naprawa-sieci/index.html": "67980b60e4e08228dd80152e428f7eb4fc063bb5198568a96583fd1831c087c9",
-  "public/uk/montaz-sieci/index.html": "b8b5afeb6af5a57392a9f2fd6b9a7a929ac15d9ee35026107dff80411a2af239",
+  "public/uk/naprawa-sieci/index.html": "5322ff46f08d9dbe2af71b0d9569f0a694deae1fa700c2b469dddbd639d52f28",
+  "public/uk/montaz-sieci/index.html": "5b846591af2041ce4b5bcfbc6241b6cb091b673bf1b687346b62f822707c2d3b",
   "public/en/index.html": "c7500d7029d4a7e6fba196f55ed72133adb0133e4d13bfd18ed9b88c392ea757",
   "public/en/naprawa-wifi/index.html": "ed6d4474c0b90c421fce936cd22354dd4e17f2c89049d2a08495fe8c8907a0b7",
-  "public/en/naprawa-sieci/index.html": "33c8584b74f4a19df31bfbe7e4f710cf88dd02f5518649967ac25a5e8867a2d4",
-  "public/en/montaz-sieci/index.html": "67530ed7094bddd3cf04f6d1fe9c7ab5b36edfa8acda2b2d6c2aa5318a04d8c9"
+  "public/en/naprawa-sieci/index.html": "533154842c8b7753c32350f84e053ebaf53b8c90769cf164889bbbf9b5e0b307",
+  "public/en/montaz-sieci/index.html": "5383b65675ade8a79e19f355b98eefa3125fcbb5f8febffb5810f13196d8a044"
 };
 // Legacy PHP routes now redirect directly to their established canonical URLs.
 const reviewedProtectedFileHashes = {

@@ -1,4 +1,3 @@
-// Shared factual copy for four locales. Preserve URLs and the published rate conditions.
 export const copy = {
   "pl": {
     "scope": "Dla klientów indywidualnych i organizacji",
@@ -171,7 +170,19 @@ export const copy = {
         [
           "Kiedy możecie przyjechać?",
           "Podaj lokalizację i objawy. Możliwy termin ustalimy podczas kontaktu."
+        ],
+        [
+          "Czy limit 100 Mb/s oznacza uszkodzony kabel?",
+          "Niekoniecznie. Przyczyną może być port urządzenia, przewód między urządzeniem a gniazdem albo zakończenie linii. Sprawdzamy połączenie po kolei i odróżniamy prędkość łącza Ethernet od wyniku testu internetu. Zakres ewentualnej naprawy uzgadniamy po diagnozie."
+        ],
+        [
+          "Co przygotować przed naprawą LAN?",
+          "Podaj, które gniazdo lub urządzenie nie działa i od kiedy. Napisz, czy inne urządzenia mają połączenie. Jeśli możesz, przygotuj dostęp do gniazda oraz routera lub switcha. Nie wysyłaj haseł."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/#speeds",
+        "Jak sprawdzać połączenia LAN i prędkość łącza"
       ]
     },
     "install": {
@@ -181,7 +192,7 @@ export const copy = {
       "accent": "Okablowanie i gniazda RJ45 w domu lub firmie",
       "intro": "Prowadzimy kable, montujemy gniazda RJ45 i podłączamy punkty sieciowe do routera lub switcha.",
       "heading": "Co obejmuje montaż LAN",
-      "explanation": "W gotowym lokalu sprawdzamy dostępne trasy. Sposób prowadzenia kabli i prace wykończeniowe uzgadniamy przed montażem.",
+      "explanation": "Przed montażem LAN ustalamy miejsca urządzeń, liczbę punktów i dostępne trasy przewodów. W gotowym lokalu sposób prowadzenia kabli może być inny niż podczas remontu, dlatego zakres prac i ewentualne prace wykończeniowe uzgadniamy przed rozpoczęciem. Ustalamy też sposób sprawdzenia gotowych połączeń oraz oznaczenia punktów, aby po montażu było wiadomo, dokąd prowadzi każda linia.",
       "features": [
         [
           "Plan punktów i tras",
@@ -204,7 +215,19 @@ export const copy = {
         [
           "Czy można dołożyć sieć po remoncie?",
           "Po sprawdzeniu istniejących tras ustalimy, gdzie i jak można poprowadzić przewody."
+        ],
+        [
+          "Co przygotować do wyceny montażu LAN?",
+          "Przygotuj plan pomieszczeń lub zdjęcia, miejsca urządzeń, przybliżoną liczbę punktów i informację o etapie remontu. Na tej podstawie omówimy trasy, materiały i zakres prac."
+        ],
+        [
+          "Jak sprawdzacie gotowe punkty LAN?",
+          "Sprawdzamy połączenia i uzyskaną prędkość. Sposób testowania oraz oznaczenia punktów uzgadniamy przed pracą. Jeśli potrzebujesz dokumentacji wyników, podaj wymagania przy wycenie."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/",
+        "Jak zaplanować kable i gniazda LAN przed remontem"
       ]
     },
     "priceQuestion": "Czy do ceny godziny dochodzi opłata za usługę?",
@@ -415,7 +438,19 @@ export const copy = {
         [
           "Когда сможете приехать?",
           "Укажите адрес и симптомы. Возможное время обсудим при обращении."
+        ],
+        [
+          "Ограничение 100 Мбит/с означает повреждение кабеля?",
+          "Не обязательно. Причина может быть в порте устройства, кабеле между устройством и розеткой или окончании линии. Проверяем подключение по порядку и различаем скорость соединения Ethernet и результат теста интернета. Объём возможного ремонта согласуем после диагностики."
+        ],
+        [
+          "Что подготовить перед ремонтом LAN?",
+          "Укажите, какая розетка или устройство не работает и с какого момента. Напишите, есть ли подключение у других устройств. По возможности обеспечьте доступ к розетке и роутеру или коммутатору. Не отправляйте пароли."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/#speeds",
+        "Как проверять соединения LAN и скорость линии"
       ]
     },
     "install": {
@@ -425,7 +460,7 @@ export const copy = {
       "accent": "Кабели и розетки RJ45 дома и в организации",
       "intro": "Прокладываем кабели, устанавливаем розетки RJ45 и подключаем сетевые точки к роутеру или коммутатору.",
       "heading": "Что входит в монтаж LAN",
-      "explanation": "В готовом помещении проверим доступные трассы. Способ прокладки и отделочные работы согласуем до монтажа.",
+      "explanation": "Перед монтажом LAN определяем места устройств, число точек и доступные трассы кабелей. В готовом помещении способ прокладки может отличаться от прокладки во время ремонта, поэтому объём работ и возможную отделку согласуем заранее. Также согласуем способ проверки готовых соединений и маркировку точек, чтобы после монтажа было понятно, куда ведёт каждая линия.",
       "features": [
         [
           "План точек и трасс",
@@ -448,7 +483,19 @@ export const copy = {
         [
           "Можно добавить сеть после ремонта?",
           "Проверим существующие трассы и обсудим, где и как можно проложить кабели."
+        ],
+        [
+          "Что подготовить для оценки монтажа LAN?",
+          "Подготовьте план помещений или фотографии, места устройств, примерное число точек и сведения об этапе ремонта. На этой основе обсудим трассы, материалы и объём работ."
+        ],
+        [
+          "Как проверяете готовые точки LAN?",
+          "Проверяем соединения и полученную скорость. Способ проверки и маркировку точек согласуем до работы. Если нужна документация с результатами, сообщите требования при оценке."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/",
+        "Как спланировать кабели и розетки LAN до ремонта"
       ]
     },
     "priceQuestion": "К стоимости часа добавляется плата за услугу?",
@@ -659,7 +706,19 @@ export const copy = {
         [
           "Коли зможете приїхати?",
           "Укажіть адресу й симптоми. Можливий час обговоримо під час звернення."
+        ],
+        [
+          "Обмеження 100 Мбіт/с означає пошкодження кабелю?",
+          "Не обов’язково. Причина може бути в порту пристрою, кабелі між пристроєм і розеткою або закінченні лінії. Перевіряємо підключення послідовно й розрізняємо швидкість з’єднання Ethernet і результат тесту інтернету. Обсяг можливого ремонту погоджуємо після діагностики."
+        ],
+        [
+          "Що підготувати перед ремонтом LAN?",
+          "Укажіть, яка розетка чи пристрій не працює та відколи. Напишіть, чи є підключення в інших пристроїв. За можливості забезпечте доступ до розетки й роутера або комутатора. Не надсилайте паролі."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/#speeds",
+        "Як перевіряти з’єднання LAN і швидкість лінії"
       ]
     },
     "install": {
@@ -669,7 +728,7 @@ export const copy = {
       "accent": "Кабелі й розетки RJ45 вдома та в організації",
       "intro": "Прокладаємо кабелі, встановлюємо розетки RJ45 і підключаємо мережеві точки до роутера або комутатора.",
       "heading": "Що входить у монтаж LAN",
-      "explanation": "У готовому приміщенні перевіримо доступні траси. Спосіб прокладання й оздоблювальні роботи погодимо до монтажу.",
+      "explanation": "Перед монтажем LAN визначаємо місця пристроїв, кількість точок і доступні траси кабелів. У готовому приміщенні спосіб прокладання може відрізнятися від прокладання під час ремонту, тому обсяг робіт і можливе оздоблення погоджуємо заздалегідь. Також погоджуємо спосіб перевірки готових з’єднань і маркування точок, щоб після монтажу було зрозуміло, куди веде кожна лінія.",
       "features": [
         [
           "План точок і трас",
@@ -692,7 +751,19 @@ export const copy = {
         [
           "Можна додати мережу після ремонту?",
           "Перевіримо наявні траси й обговоримо, де та як можна прокласти кабелі."
+        ],
+        [
+          "Що підготувати для оцінки монтажу LAN?",
+          "Підготуйте план приміщень або фотографії, місця пристроїв, приблизну кількість точок та інформацію про етап ремонту. На цій основі обговоримо траси, матеріали й обсяг робіт."
+        ],
+        [
+          "Як перевіряєте готові точки LAN?",
+          "Перевіряємо з’єднання й отриману швидкість. Спосіб перевірки та маркування точок погоджуємо до роботи. Якщо потрібна документація з результатами, повідомте вимоги під час оцінки."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/",
+        "Як спланувати кабелі й розетки LAN до ремонту"
       ]
     },
     "priceQuestion": "До вартості години додається плата за послугу?",
@@ -903,7 +974,19 @@ export const copy = {
         [
           "When can you visit?",
           "Send your location and symptoms. We will discuss an available time when you contact us."
+        ],
+        [
+          "Does a 100 Mbps limit mean the cable is damaged?",
+          "Not necessarily. The cause may be a device port, the cable between the device and the socket, or a cable termination. We check the connection step by step and distinguish Ethernet link speed from an internet speed test result. Any repair scope is agreed after diagnosis."
+        ],
+        [
+          "What should I prepare before a LAN repair?",
+          "Tell us which socket or device is not working and when the problem started. Let us know whether other devices can connect. If possible, provide access to the socket and the router or switch. Do not send passwords."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/#speeds",
+        "How to check LAN connections and link speed"
       ]
     },
     "install": {
@@ -913,7 +996,7 @@ export const copy = {
       "accent": "Cabling and RJ45 sockets for homes and businesses",
       "intro": "We run cables, install RJ45 sockets and connect network points to your router or switch.",
       "heading": "What LAN installation includes",
-      "explanation": "In a finished property, we check available routes. Cable routing and any finishing work are agreed before installation.",
+      "explanation": "Before installing a LAN, we agree device locations, the number of network points and available cable routes. Cable routing in a finished property may differ from routing during renovation, so we agree the work and any finishing tasks in advance. We also agree how the completed connections will be checked and the points labelled, so each cable route can be identified afterwards.",
       "features": [
         [
           "Point and route plan",
@@ -936,7 +1019,19 @@ export const copy = {
         [
           "Can you add a network after renovation?",
           "We check existing routes and discuss where and how the cables can be run."
+        ],
+        [
+          "What should I prepare for a LAN installation quote?",
+          "Prepare a floor plan or photos, device locations, an approximate number of network points and the renovation stage. We can then discuss cable routes, materials and the work required."
+        ],
+        [
+          "How do you check the completed LAN points?",
+          "We check the connections and achieved speed. The testing method and point labels are agreed before work starts. If you need documented results, tell us your requirements when requesting a quote."
         ]
+      ],
+      "guideLink": [
+        "siec-lan-w-domu-przed-remontem/",
+        "How to plan LAN cables and sockets before renovation"
       ]
     },
     "priceQuestion": "Is a service fee added to the hourly rate?",
